@@ -1,0 +1,70 @@
+{
+  "run_at": "2026-12-24T18:10:59+00:00",
+  "successful": [
+    {
+      "journal_id": "science-education",
+      "count": 712
+    },
+    {
+      "journal_id": "jrst",
+      "count": 719
+    },
+    {
+      "journal_id": "ijse",
+      "count": 1371
+    },
+    {
+      "journal_id": "rise",
+      "count": 816
+    },
+    {
+      "journal_id": "jset",
+      "count": 655
+    },
+    {
+      "journal_id": "ijsme",
+      "count": 930
+    },
+    {
+      "journal_id": "ijstem",
+      "count": 598
+    },
+    {
+      "journal_id": "sse",
+      "count": 89
+    },
+    {
+      "journal_id": "rste",
+      "count": 523
+    },
+    {
+      "journal_id": "csse",
+      "count": 509
+    },
+    {
+      "journal_id": "ijseb",
+      "count": 270
+    },
+    {
+      "journal_id": "eer",
+      "count": 1207
+    },
+    {
+      "journal_id": "jee",
+      "count": 375
+    },
+    {
+      "journal_id": "jste",
+      "count": 487
+    }
+  ],
+  "failed": [
+    {
+      "journal_id": "cae",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "sources": [
+    "https://api.crossref.org/"
+  ]
+}
