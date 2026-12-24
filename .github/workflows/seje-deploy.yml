@@ -62,7 +62,7 @@ jobs:
         run: |
           mkdir -p _site
           cp index.html _site/index.html
-          cp .nojekyll _site/.nojekyll
+          touch _site/.nojekyll
           cp -r assets data _site/
 
       - name: Configure Pages
