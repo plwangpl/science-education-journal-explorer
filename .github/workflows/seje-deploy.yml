@@ -1,0 +1,84 @@
+
+name: SEJE · Sync metadata and publish Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * 1'  # Mon 03:23 UTC = 11:23 Taiwan
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: seje-pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Refresh real articles on manual and scheduled runs
+        id: sync
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          SEJE_CONTACT_EMAIL: ${{ secrets.SEJE_CONTACT_EMAIL }}
+        run: python scripts/update_articles.py
+
+      - name: Commit refreshed data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/articles data/update-log.json
+          if ! git diff --staged --quiet; then
+            git commit -m "data: refresh SEJE publication records [skip ci]"
+            git push
+          fi
+
+      - name: Run static and data tests
+        run: |
+          python -m unittest discover -s tests -v
+          node --check assets/app.js
+          python -c "import json,pathlib; p=pathlib.Path('data/journals.json'); d=json.loads(p.read_text()); assert len(d['journals'])==15"
+
+      - name: Prepare static site artifact
+        run: |
+          mkdir -p _site
+          cp index.html _site/index.html
+          cp .nojekyll _site/.nojekyll
+          cp -r assets data _site/
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Flag incomplete Crossref synchronization
+        if: steps.sync.outcome == 'failure'
+        run: |
+          echo "Some Crossref journal batches failed; successful batches and previous data were deployed."
+          exit 1
