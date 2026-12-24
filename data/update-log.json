@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-24T18:10:59+00:00",
+  "run_at": "2026-12-24T18:20:53+00:00",
   "successful": [
     {
       "journal_id": "science-education",
@@ -54,16 +54,15 @@
       "count": 375
     },
     {
+      "journal_id": "cae",
+      "count": 1762
+    },
+    {
       "journal_id": "jste",
       "count": 487
     }
   ],
-  "failed": [
-    {
-      "journal_id": "cae",
-      "error": "HTTP Error 404: Not Found"
-    }
-  ],
+  "failed": [],
   "sources": [
     "https://api.crossref.org/"
   ]
