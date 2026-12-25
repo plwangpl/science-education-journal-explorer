@@ -1,65 +1,180 @@
 {
-  "run_at": "2026-12-24T18:20:53+00:00",
+  "run_at": "2026-12-25T05:46:00+00:00",
   "successful": [
     {
       "journal_id": "science-education",
-      "count": 712
+      "count": 712,
+      "queried_issn": "1098-237X"
     },
     {
       "journal_id": "jrst",
-      "count": 719
+      "count": 719,
+      "queried_issn": "1098-2736"
     },
     {
       "journal_id": "ijse",
-      "count": 1371
+      "count": 1371,
+      "queried_issn": "1464-5289"
     },
     {
       "journal_id": "rise",
-      "count": 816
+      "count": 815,
+      "queried_issn": "1573-1898"
     },
     {
       "journal_id": "jset",
-      "count": 655
+      "count": 655,
+      "queried_issn": "1573-1839"
     },
     {
       "journal_id": "ijsme",
-      "count": 930
+      "count": 930,
+      "queried_issn": "1573-1774"
     },
     {
       "journal_id": "ijstem",
-      "count": 598
+      "count": 598,
+      "queried_issn": "2196-7822"
     },
     {
       "journal_id": "sse",
-      "count": 89
+      "count": 89,
+      "queried_issn": "1940-8412"
     },
     {
       "journal_id": "rste",
-      "count": 523
+      "count": 523,
+      "queried_issn": "1470-1138"
     },
     {
       "journal_id": "csse",
-      "count": 509
+      "count": 375,
+      "queried_issn": "1871-1510"
     },
     {
       "journal_id": "ijseb",
-      "count": 270
+      "count": 270,
+      "queried_issn": "2154-8463"
     },
     {
       "journal_id": "eer",
-      "count": 1207
+      "count": 1207,
+      "queried_issn": "1469-5871"
     },
     {
       "journal_id": "jee",
-      "count": 375
+      "count": 375,
+      "queried_issn": "1940-1892"
     },
     {
       "journal_id": "cae",
-      "count": 1762
+      "count": 1761,
+      "queried_issn": "0360-1315"
     },
     {
       "journal_id": "jste",
-      "count": 487
+      "count": 487,
+      "queried_issn": "1573-1847"
+    },
+    {
+      "journal_id": "science-and-education",
+      "count": 893,
+      "queried_issn": "1573-1901"
+    },
+    {
+      "journal_id": "jbse",
+      "count": 747,
+      "queried_issn": "2538-7138"
+    },
+    {
+      "journal_id": "apse",
+      "count": 158,
+      "queried_issn": "2364-1177"
+    },
+    {
+      "journal_id": "diser",
+      "count": 174,
+      "queried_issn": "2662-2300"
+    },
+    {
+      "journal_id": "sei",
+      "count": 367,
+      "queried_issn": "2077-2327"
+    },
+    {
+      "journal_id": "cerp",
+      "count": 822,
+      "queried_issn": "1756-1108"
+    },
+    {
+      "journal_id": "jce",
+      "count": 5985,
+      "queried_issn": "1938-1328"
+    },
+    {
+      "journal_id": "prper",
+      "count": 1084,
+      "queried_issn": "2469-9896"
+    },
+    {
+      "journal_id": "physics-education",
+      "count": 2260,
+      "queried_issn": "1361-6552"
+    },
+    {
+      "journal_id": "cbe-lse",
+      "count": 804,
+      "queried_issn": "1931-7913"
+    },
+    {
+      "journal_id": "jbe",
+      "count": 579,
+      "queried_issn": "2157-6009"
+    },
+    {
+      "journal_id": "jmbe",
+      "count": 1034,
+      "queried_issn": "1935-7885"
+    },
+    {
+      "journal_id": "jge",
+      "count": 410,
+      "queried_issn": "1089-9995"
+    },
+    {
+      "journal_id": "jster",
+      "count": 193,
+      "queried_issn": "2520-8713"
+    },
+    {
+      "journal_id": "ejmste",
+      "count": 2220,
+      "queried_issn": "1305-8223"
+    },
+    {
+      "journal_id": "ajee",
+      "count": 565,
+      "queried_issn": "2049-775X"
+    },
+    {
+      "journal_id": "irgee",
+      "count": 295,
+      "queried_issn": "1747-7611"
+    },
+    {
+      "journal_id": "visitor-studies",
+      "count": 127,
+      "queried_issn": "1934-7715"
+    },
+    {
+      "journal_id": "jme",
+      "count": 552,
+      "queried_issn": "2051-6169"
+    },
+    {
+      "journal_id": "jcal",
+      "count": 1335,
+      "queried_issn": "1365-2729"
     }
   ],
   "failed": [],

@@ -1,0 +1,2069 @@
+{
+  "journal_id": "diser",
+  "updated_at": "2026-12-25T05:46:00+00:00",
+  "window_start": "2016-12-25",
+  "window_end": "2026-12-25",
+  "source": "Crossref REST API",
+  "queried_issn": "2662-2300",
+  "status": "complete-10y",
+  "article_count": 174,
+  "articles": [
+    {
+      "doi": "10.1186/s43031-026-00181-z",
+      "title": "From naïve certainty to intellectual humility: how an AI-SSI curriculum reshapes high school students’ socioscientific orientations",
+      "date": "2026-11-24",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00180-0",
+      "title": "Making science more relevant: pre-service science teachers’ perspectives on adopting a systems thinking approach",
+      "date": "2026-11-24",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00178-8",
+      "title": "Characterizing blended sensemaking in group discussions: a case study on mathematical modeling of population growth",
+      "date": "2026-10-08",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00179-7",
+      "title": "Exploring grade 5–8 novice science teachers’ PCK development for socioscientific issues-based teaching",
+      "date": "2026-10-06",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00177-9",
+      "title": "Artificial intelligence, augmented reality, and virtual reality in science education: scientific mapping and future research",
+      "date": "2026-09-29",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00176-w",
+      "title": "Grounded opinion forming processes – an underused learning frame for socioscientific issues instruction",
+      "date": "2026-09-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00175-x",
+      "title": "Critical modelling of socioscientific issues: fostering critical scientific literacy in Latin America",
+      "date": "2026-09-15",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00170-2",
+      "title": "ChatGPT-generated socioscientific issues in the context of systems thinking: affordances and limitations",
+      "date": "2026-09-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00174-y",
+      "title": "The effects of socioscientific issue-based education on science teachers’ cognitive structures, affective tendencies and scientific thinking habits",
+      "date": "2026-08-25",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00171-1",
+      "title": "Promoting student agency in science education: a meta-synthesis",
+      "date": "2026-08-25",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "meta-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00173-z",
+      "title": "Developing and validating a multi-tiered instrument for assessing knowledge and reasoning about socioscientific issues",
+      "date": "2026-08-17",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00172-0",
+      "title": "Development and psychometric validation of a multidimensional chemistry coping strategies scale for secondary school students",
+      "date": "2026-08-12",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [
+        "scale-development"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00168-w",
+      "title": "Developing in students’ positive attitude towards biology using students’ centred instructional strategies",
+      "date": "2026-07-27",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "survey",
+        "experiment"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00169-9",
+      "title": "The relationship between science teachers’ assessment practices in model-based teaching, their beliefs about models and their educational experiences",
+      "date": "2026-07-24",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00164-0",
+      "title": "Developing deep knowledge by connecting scientific ideas with data through reasoning to support claims",
+      "date": "2026-06-24",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00167-x",
+      "title": "Scientific practices in science education, 2013–2023: bibliometric mapping and thematic synthesis",
+      "date": "2026-06-09",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "scale-development",
+        "content-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00163-1",
+      "title": "Latent growth of elementary science teachers’ epistemic orientation in professional development: a curve-of-factors Model",
+      "date": "2026-05-21",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00166-y",
+      "title": "A social emotional competence perspective: promoting students’ social decision-making and emotional management through socio-scientific issues learning",
+      "date": "2026-05-18",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00165-z",
+      "title": "Exploring high school students’ learning interests and information sources on viruses and COVID-19",
+      "date": "2026-05-05",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00158-y",
+      "title": "Socioscientific issues as a lens for examining the relationship between NOS understanding and argumentation skills",
+      "date": "2026-04-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00162-2",
+      "title": "Exploring science teachers’ beliefs and epistemic knowledge of scientific explanation",
+      "date": "2026-04-09",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00161-3",
+      "title": "Business-led informal STEM outreach: bridging industry, education, and workforce development",
+      "date": "2026-04-03",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00160-4",
+      "title": "Teacher agency during a K-12 place-based collaborative design process centered around a socio-scientific issue in Northern Alaska",
+      "date": "2026-04-03",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00159-x",
+      "title": "National biology learning objectives and assessment questions often overlook science’s connection to society",
+      "date": "2026-04-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00157-z",
+      "title": "Epistemic emotions as markers and mechanisms in socio-scientific issue learning through digital curation",
+      "date": "2026-03-13",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study",
+        "content-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00156-0",
+      "title": "Nature journaling: a space for student sensemaking regarding the crosscutting concepts",
+      "date": "2026-03-09",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00155-1",
+      "title": "Designing a critical AI literacy program for K-8 STEM education: Adopting a community-centered approach",
+      "date": "2026-02-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00152-w",
+      "title": "Exploring motivational mechanisms to learn in a national chemistry projects competition: lessons from a retrospective study",
+      "date": "2026-02-14",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-026-00154-2",
+      "title": "Artificial intelligence in science education: global insights and future directions",
+      "date": "2026-02-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00142-y",
+      "title": "Synergistic scaffolding in promoting high school learners’ conceptual understanding of chemical and physical change in a simulated inquiry-based learning environment",
+      "date": "2026-01-21",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "experiment"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00153-9",
+      "title": "Advancing STEM education research with ontology",
+      "date": "2026-01-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00151-x",
+      "title": "Exploring large language model’s capabilities in identifying science teacher PCK using lesson plans and open-ended questions",
+      "date": "2026-01-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00148-6",
+      "title": "Profiling the integrated application of multiple representations for the teaching of chemical concepts: teaching practices based on multiple representations",
+      "date": "2026-01-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00147-7",
+      "title": "AI integration in science education classrooms: insights from preservice teachers on application, support, and training for multilingual learners",
+      "date": "2026-01-14",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00150-y",
+      "title": "Leveraging AI and network analysis to uncover learning trajectories of energy to Foster knowledge-in-use in science education",
+      "date": "2025-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00146-8",
+      "title": "Collaboration with ChatGPT: preservice elementary teachers analyzing and interpreting student responses",
+      "date": "2025-11-25",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00149-5",
+      "title": "Extending a pretrained language model (BERT) using an ontological perspective to classify students’ scientific expertise level from written responses",
+      "date": "2025-11-24",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00145-9",
+      "title": "Using a large language model to provide individualized feedback for pre-service physics teachers’ written reflections",
+      "date": "2025-11-21",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00144-w",
+      "title": "Different lenses for equity: exploring student perspectives of a socioscientific issue",
+      "date": "2025-11-21",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00141-z",
+      "title": "Characterizing students’ energy learning trajectories",
+      "date": "2025-11-12",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "longitudinal"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00143-x",
+      "title": "Integrating AI in STEM education: exploring future STEM competencies of pre-service science teachers in the Philippines",
+      "date": "2025-11-04",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00138-8",
+      "title": "Effects of paper-based problem scenarios on high school biological problem-solving skills and academic achievement",
+      "date": "2025-09-12",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [
+        "experiment"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00140-0",
+      "title": "Cognitive resources drawn from different STEM disciplines for interpreting a titration experiment logistic graph: a case study of student thinking",
+      "date": "2025-09-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00139-7",
+      "title": "Modifying water quality monitoring laboratory experience: a comparative analysis of in-person vs. online delivery for environmental engineering students",
+      "date": "2025-09-09",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "design-based"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00137-9",
+      "title": "Fostering scientific creativity in science education through scientific problem-solving approaches and STEM contexts: a meta-analysis",
+      "date": "2025-08-04",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "meta-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00134-y",
+      "title": "Re-examining the relationship between three-dimensional science and engineering knowledge and student interest: a mixed methods study",
+      "date": "2025-07-21",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00136-w",
+      "title": "Cultivating critical reflection through socioscientific perspectives",
+      "date": "2025-07-17",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00135-x",
+      "title": "Teachers’ conceptions of the role of mathematics in STEM higher education",
+      "date": "2025-07-07",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00133-z",
+      "title": "Pre-service physics teachers learning to teach biology: the influence of an out-of-field teaching course on professional identity",
+      "date": "2025-07-04",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [
+        "content-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00131-1",
+      "title": "Designing for and investigating elementary students’ cognitive flexibility, science, and literacy achievement in project-based science learning",
+      "date": "2025-07-01",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00132-0",
+      "title": "Defining students’ socioscientific issues classroom decision-making components and practice proficiencies",
+      "date": "2025-06-23",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00129-9",
+      "title": "Teacher candidates’ epistemic reflexivity about elementary science instruction",
+      "date": "2025-06-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00130-2",
+      "title": "Children’s perspective-taking and decision-making on forests and land use",
+      "date": "2025-05-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00128-w",
+      "title": "The potential functions of reading and writing activities within scientific inquiry in primary education",
+      "date": "2025-05-19",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00127-x",
+      "title": "Promoting equitable and high-quality STEM education in China from an ecological perspective",
+      "date": "2025-05-07",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00126-y",
+      "title": "Fostering critical consciousness: a systematic review of K-12 teachers’ integrations of sociopolitical issues in science and mathematics classrooms",
+      "date": "2025-04-22",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00125-z",
+      "title": "Integrating generative AI into STEM education: enhancing conceptual understanding, addressing misconceptions, and assessing student acceptance",
+      "date": "2025-03-31",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [
+        "experiment"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00124-0",
+      "title": "Empowering future scientists: mentors employ various strategies to engage students in professional science disciplinary literacy practices",
+      "date": "2025-02-28",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00123-1",
+      "title": "The challenge of the application of augmented reality in science education in China: a systematic review",
+      "date": "2025-02-10",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00121-3",
+      "title": "First five years of Disciplinary and Interdisciplinary Science Education Research (DISER)",
+      "date": "2025-02-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00122-2",
+      "title": "Inquiry-based learning in Bangladesh: insights into middle and high school students’ experiences and 21st century skill development",
+      "date": "2025-01-27",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-025-00120-4",
+      "title": "3D plants: the impact of integrating science, design, and technology on high school student learning and interests in STEAM subjects and careers",
+      "date": "2025-01-10",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00119-3",
+      "title": "A reflective study on adopting inquiry-based science teaching methods",
+      "date": "2024-12-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00118-4",
+      "title": "Socioscientific issues: promoting science teachers’ pedagogy on social justice",
+      "date": "2024-12-20",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00117-5",
+      "title": "Science teachers’ perspectives and prior practices for science centre visit: strategies development",
+      "date": "2024-12-19",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00112-w",
+      "title": "STEM major’s decision to teach: examining teaching experiences in high-needs communities",
+      "date": "2024-11-25",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00116-6",
+      "title": "Development of an assessment tool for collaborative problem-solving skills in chemistry",
+      "date": "2024-11-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00115-7",
+      "title": "Analyzing students’ systems thinking in-situ through screencasts in the context of computational modeling: a case study",
+      "date": "2024-11-11",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00114-8",
+      "title": "Using reflection and dialog feedback to promote the development of situated and dynamic pedagogical content knowledge",
+      "date": "2024-10-24",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00113-9",
+      "title": "Exploring programmatic elements that foster neurodiverse children and adolescents’ participation in informal STEM learning programs: a systematic review",
+      "date": "2024-10-21",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00110-y",
+      "title": "Paradoxical perceptions: minoritized high school students’ stereotypical and expansive views of science and scientists at an urban, inclusive STEM-focused high school (ISHS)",
+      "date": "2024-10-09",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00111-x",
+      "title": "From classroom learning to real-world skills: an autoethnographic account of school field trips and STEM work immersion program management",
+      "date": "2024-10-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00109-5",
+      "title": "Computer simulation and video media instructional packages in improving learning outcomes of Chemistry students in Ife Central Local Government Area",
+      "date": "2024-09-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey",
+        "experiment"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00108-6",
+      "title": "Unpacking the nuances: an exploratory multilevel analysis on the operationalization of integrated STEM education and student attitudinal change",
+      "date": "2024-08-22",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00103-x",
+      "title": "Video watching and hands-on experiments to learn science: what can each uniquely contribute?",
+      "date": "2024-08-13",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [
+        "experiment"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00106-8",
+      "title": "Alternative grading practices in undergraduate STEM education: a scoping review",
+      "date": "2024-05-06",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00105-9",
+      "title": "Characterization of physics and astronomy assistant professors’ reflections on their teaching: can they promote engagement in instructional change?",
+      "date": "2024-04-17",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00099-4",
+      "title": "Effects of professional development program on primary science teachers’ ICT use in China: mediation effects of science teachers’ knowledge, beliefs and instructional practice",
+      "date": "2024-03-05",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00102-y",
+      "title": "Are science competitions meeting their intentions? a case study on affective and cognitive predictors of success in the Physics Olympiad",
+      "date": "2024-03-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00100-0",
+      "title": "Moving from surviving to thriving: a taxonomy of beginning science teacher challenges",
+      "date": "2024-03-01",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00098-5",
+      "title": "Teacher candidates’ views of future SSI instruction: a multiple case study",
+      "date": "2024-02-14",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00097-6",
+      "title": "From implementation to reflection: exploring faculty experiences in a curriculum-focused FOLC through multi-case analysis",
+      "date": "2024-02-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00096-7",
+      "title": "An analysis of students’ perceptions of teachers’ questioning in secondary biology classrooms",
+      "date": "2024-02-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00092-3",
+      "title": "Development and validation of an instrument for measuring civic scientific literacy",
+      "date": "2024-02-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00094-1",
+      "title": "A study on textbook use and its effects on students’ academic performance",
+      "date": "2024-01-17",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-024-00095-8",
+      "title": "Revalidating a measurement instrument of spatial thinking ability for junior and high school students",
+      "date": "2024-01-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00091-4",
+      "title": "An analysis of Chinese chemistry curriculum standards based on OECD Education 2030 Curriculum Content Mapping",
+      "date": "2024-01-03",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00089-y",
+      "title": "Do science teachers’ believes related to inquiry-based teaching affect students’ science process skills? Evidence from a multilevel model analysis",
+      "date": "2024-01-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00084-3",
+      "title": "Two-Ways thinking and Two-Eyed Seeing as ways of implementing Indigenous perspectives in the science education curriculum",
+      "date": "2023-12-21",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00088-z",
+      "title": "Transforming standards into classrooms for knowledge-in-use: an effective and coherent project-based learning system",
+      "date": "2023-12-20",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00093-2",
+      "title": "Development and validation of an instrument for assessing scientific literacy from junior to senior high school",
+      "date": "2023-12-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00090-5",
+      "title": "Chinese pre-service chemistry teachers’ perception of augmented reality-assisted secondary chemistry learning",
+      "date": "2023-12-08",
+      "method": "qualitative",
+      "method_confidence": "low",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00085-2",
+      "title": "A tale of two progressions: students’ learning progression of the particle nature of matter and teachers’ perception on the progression",
+      "date": "2023-12-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00086-1",
+      "title": "Exploring the influence of collaborative data-based decision making among teachers in professional learning communities on teaching practice",
+      "date": "2023-12-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00087-0",
+      "title": "Publisher Correction: Effect of retrieval practice and drawing on high school students’ conceptual understanding of the carbon cycle",
+      "date": "2023-11-29",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00082-5",
+      "title": "Curriculum content mapping of the Chinese National Biology Curriculum Standards for middle school: an analysis from the OECD Education 2030 perspective",
+      "date": "2023-11-17",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "content-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00083-4",
+      "title": "Effect of retrieval practice and drawing on high school students’ conceptual understanding of the carbon cycle",
+      "date": "2023-11-06",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00081-6",
+      "title": "Policy translation in assemblage: networked actors mediating science teachers’ policy play",
+      "date": "2023-10-23",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "ethnography"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00078-1",
+      "title": "Alignment analysis of teaching–learning-assessment within the classroom: how teachers implement project-based learning under the curriculum standards",
+      "date": "2023-09-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study",
+        "content-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00080-7",
+      "title": "Refinement of an instrument measuring science teachers’ knowledge of language through mixed method",
+      "date": "2023-08-21",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00079-0",
+      "title": "Characterizing faculty motivation to implement three-dimensional learning",
+      "date": "2023-08-14",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00077-2",
+      "title": "Unravelling early childhood pre-service teachers’ implicit stereotypes of scientists by using the repertory grid technique",
+      "date": "2023-07-04",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00076-3",
+      "title": "Professional development programs to improve science teachers’ skills in the facilitation of argumentation in science classroom—a systematic review",
+      "date": "2023-06-20",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00075-4",
+      "title": "An understanding of falling bodies across schooling and experience based on the conceptual prevalence framework",
+      "date": "2023-06-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00072-7",
+      "title": "Creating Digital Sci-Fi Narratives through Multimodal Composing to Promote Adolescent Students’ STEM Education",
+      "date": "2023-05-12",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00074-5",
+      "title": "Learning science through a collaborative invention project in primary school",
+      "date": "2023-05-08",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00073-6",
+      "title": "A content analysis of alignment messages to the Next Generation Science Standards",
+      "date": "2023-04-03",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "content-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-023-00071-8",
+      "title": "Publisher Correction: Student interaction discourse moves: characterizing and visualizing student discourse patterns",
+      "date": "2023-02-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00070-1",
+      "title": "Investigating the presence of mathematics and the levels of cognitively demanding mathematical tasks in integrated STEM units",
+      "date": "2023-02-01",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00068-9",
+      "title": "Student interaction discourse moves: characterizing and visualizing student discourse patterns",
+      "date": "2023-01-19",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00069-8",
+      "title": "Teaching controversial socio-scientific issues in online exhibits of science museums: Covid-19 on the scene",
+      "date": "2023-01-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00067-w",
+      "title": "A case study of a novel summer bridge program to prepare transfer students for research in biological sciences",
+      "date": "2022-12-20",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00066-x",
+      "title": "A qualitative study of teachers’ and students’ experiences with a context-based curriculum unit designed in collaboration with STEM professionals and science educators",
+      "date": "2022-10-29",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00065-y",
+      "title": "Towards water literacy: an interdisciplinary analysis of standards for teaching and learning about humans and Water",
+      "date": "2022-08-29",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "content-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00064-z",
+      "title": "The lived experiences of pre-service science teachers designing and teaching socioscientific issues-based units",
+      "date": "2022-07-01",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00054-1",
+      "title": "Examining the usability and viability of using a simulated classroom environment to prepare preservice science teachers during and after the COVID-19 pandemic",
+      "date": "2022-06-15",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "survey",
+        "content-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00062-1",
+      "title": "Exploring the relationship between individual characteristics and argumentative discourse styles: the role of achievement goals and personality traits",
+      "date": "2022-06-08",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00063-0",
+      "title": "Gender demographics of departmental seminar speakers reflect gender disparities of faculty hosts",
+      "date": "2022-06-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00060-3",
+      "title": "The impacts of COVID-19 on K-8 science teaching and teachers",
+      "date": "2022-05-16",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00061-2",
+      "title": "The shifting educational landscape: science teachers’ practice during the COVID-19 pandemic through an activity theory lens",
+      "date": "2022-05-04",
+      "method": "conceptual",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00058-x",
+      "title": "Publisher Correction: “It’s all in the moment”: a mixed-methods study of elementary science teacher adaptiveness following professional development on knowledge generation approaches",
+      "date": "2022-04-28",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00056-z",
+      "title": "Irish secondary school science teachers’ perspectives on addressing the COVID-19 crisis as socioscientific issues",
+      "date": "2022-04-25",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00057-y",
+      "title": "Teaching during COVID-19: reflections of early-career science teachers",
+      "date": "2022-04-15",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00055-0",
+      "title": "The varied experience of undergraduate students during the transition to mandatory online chem lab during the initial lockdown of the COVID-19 pandemic",
+      "date": "2022-04-13",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00051-4",
+      "title": "Learning science with YouTube videos and the impacts of Covid-19",
+      "date": "2022-04-11",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00052-3",
+      "title": "“It’s all in the moment”: a mixed-methods study of elementary science teacher adaptiveness following professional development on knowledge generation approaches",
+      "date": "2022-04-05",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00053-2",
+      "title": "Student interest, concerns, and information-seeking behaviors related to COVID-19",
+      "date": "2022-04-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00050-5",
+      "title": "Publisher Correction to: supporting undergraduate students’ developing water literacy during a global pandemic: a longitudinal study",
+      "date": "2022-03-22",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "longitudinal"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00047-0",
+      "title": "Expanding the field: using digital to diversify learning in outdoor science",
+      "date": "2022-03-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00049-y",
+      "title": "Supporting undergraduate students’ developing water literacy during a global pandemic: a longitudinal study",
+      "date": "2022-03-07",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "longitudinal"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00048-z",
+      "title": "Online teaching during the COVID-19 pandemic: exploring science/STEM teachers’ curriculum and assessment practices in Canada",
+      "date": "2022-03-07",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00044-9",
+      "title": "Bhutanese science teachers’ perceptions of the nature of science: a cross-sectional study",
+      "date": "2022-02-07",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00045-8",
+      "title": "A case study of student development across project-based learning units in middle school chemistry",
+      "date": "2022-02-04",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-022-00046-1",
+      "title": "“Smart” greenhouses and pluridisciplinary spaces: supporting adolescents’ engagement and self-efficacy in computation across disciplines",
+      "date": "2022-02-01",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00043-w",
+      "title": "Supporting the development of scientific understanding when constructing an evolving explanation",
+      "date": "2022-01-15",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00042-x",
+      "title": "The key characteristics of project-based learning: how teachers implement projects in K-12 science education",
+      "date": "2022-01-06",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey",
+        "case-study",
+        "content-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00040-z",
+      "title": "Connecting student interests and questions with science learning goals through project-based storylines",
+      "date": "2022-01-03",
+      "method": "conceptual",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00041-y",
+      "title": "Beyond the basics: a detailed conceptual framework of integrated STEM",
+      "date": "2021-12-13",
+      "method": "conceptual",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00038-7",
+      "title": "Contextualizing communities in an instructional improvement initiative: exploring STEM faculty engagement in teaching-related conversations",
+      "date": "2021-11-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00037-8",
+      "title": "Project-based learning in science-teacher pedagogical practicum: the role of emotional experiences in building preservice teachers’ competencies",
+      "date": "2021-11-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00036-9",
+      "title": "A close look at change: the role of an instructional-team community on an Instructor’s evolution during instructional reform",
+      "date": "2021-09-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00033-y",
+      "title": "Promoting computational thinking through project-based learning",
+      "date": "2021-08-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00035-w",
+      "title": "Graduate- and undergraduate-student perceptions of and preferences for teaching practices in STEM classrooms",
+      "date": "2021-07-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00034-x",
+      "title": "Emotional experiences of secondary pre-service teachers conducting practical work in a science lab course: individual differences and prediction of teacher efficacy",
+      "date": "2021-07-09",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00032-z",
+      "title": "Participating in the scientific publication process: exploring how pre-college students perceive publication within the scientific enterprise",
+      "date": "2021-06-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-021-00031-0",
+      "title": "Measuring the long-term effects of informal science education experiences: challenges and potential solutions",
+      "date": "2021-04-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-020-00030-7",
+      "title": "Exploring a pathway towards energy conservation through emphasizing the connections between energy, systems, and fields",
+      "date": "2021-01-26",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-020-00029-0",
+      "title": "Changes to students’ motivation to learn science",
+      "date": "2021-01-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-020-00028-1",
+      "title": "A content analysis of pre-college lesson plans on human evolution",
+      "date": "2020-09-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "content-analysis"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-020-00027-2",
+      "title": "‘Even though it might take me a while, in the end, I understand it’: a longitudinal case study of interactions between a conceptual change strategy and student motivation, interest and confidence",
+      "date": "2020-08-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-020-00026-3",
+      "title": "Incorporating socioscientific issues into a STEM education course: exploring teacher use of argumentation in SSI and plans for classroom implementation",
+      "date": "2020-08-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-020-00025-4",
+      "title": "Health education, obesity and the making of citizens",
+      "date": "2020-07-13",
+      "method": "conceptual",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-020-00024-5",
+      "title": "Graduate teaching assistants: sharing epistemic agency with non-science majors in the biology laboratory",
+      "date": "2020-06-26",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "experiment",
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-020-00023-6",
+      "title": "When goals do not concur: conflicting perceptions of school science",
+      "date": "2020-05-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-020-00022-7",
+      "title": "Fostering students’ socioscientific decision-making: exploring the effectiveness of an environmental science competition",
+      "date": "2020-04-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-020-00021-8",
+      "title": "Missed expectations: teacher and coach tensions at the boundary of STEM integration in an elementary classroom",
+      "date": "2020-03-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-020-00020-9",
+      "title": "Peer-led team learning for introductory biology: relationships between peer-leader relatability, perceived role model status, and the potential influences of these variables on student learning gains",
+      "date": "2020-02-25",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0018-5",
+      "title": "Expanding our views of science education to address sustainable development, empowerment, and social transformation",
+      "date": "2020-01-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0019-4",
+      "title": "Students’ problem-solving strategies in qualitative physics questions in a simulation-based formative assessment",
+      "date": "2020-01-03",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0016-7",
+      "title": "Interdisciplinary insights from instructor interviews reconciling “structure and function” in biology, biochemistry, and chemistry through the context of enzyme binding",
+      "date": "2019-12-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0015-8",
+      "title": "Understanding interactions in face-to-face and remote undergraduate science laboratories: a literature review",
+      "date": "2019-12-03",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0017-6",
+      "title": "Biology education research: building integrative frameworks for teaching and learning about living systems",
+      "date": "2019-12-02",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0014-9",
+      "title": "Science|Environment|Health – the emergence of a new pedagogy of complex living systems",
+      "date": "2019-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0013-x",
+      "title": "Reimagining public science education: the role of lifelong free-choice learning",
+      "date": "2019-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0012-y",
+      "title": "Modeling competence in science education",
+      "date": "2019-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0011-z",
+      "title": "Progressing chemistry education research as a disciplinary field",
+      "date": "2019-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0010-0",
+      "title": "Integrating engineering in K-12 science education: spelling out the pedagogical, epistemological, and methodological arguments",
+      "date": "2019-11-28",
+      "method": "conceptual",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0009-6",
+      "title": "Promoting deep learning through project-based learning: a design problem",
+      "date": "2019-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0008-7",
+      "title": "New directions in socioscientific issues research",
+      "date": "2019-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0007-8",
+      "title": "Physics education research for 21st century learning",
+      "date": "2019-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0006-9",
+      "title": "Argumentation and interdisciplinarity: reflections from the Oxford Argumentation in Religion and Science Project",
+      "date": "2019-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0005-x",
+      "title": "Learning progressions: framing and designing coherent sequences for STEM education",
+      "date": "2019-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0003-z",
+      "title": "The future challenge of Earth science education research",
+      "date": "2019-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1186/s43031-019-0002-0",
+      "title": "Teaching and learning nature of scientific knowledge: Is it Déjà vu all over again?",
+      "date": "2019-11-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    }
+  ]
+}

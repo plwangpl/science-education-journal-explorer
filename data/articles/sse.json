@@ -1,7 +1,1059 @@
 {
   "journal_id": "sse",
-  "updated_at": null,
-  "source": "Crossref",
-  "status": "pending",
-  "articles": []
+  "updated_at": "2026-12-25T05:46:00+00:00",
+  "window_start": "2016-12-25",
+  "window_end": "2026-12-25",
+  "source": "Crossref REST API",
+  "queried_issn": "1940-8412",
+  "status": "complete-10y",
+  "article_count": 89,
+  "articles": [
+    {
+      "doi": "10.1080/03057267.2026.2761811",
+      "title": "Reading of research literature by undergraduate science students. Practices and research",
+      "date": "2026-11-15",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2026.2717988",
+      "title": "A systematic review of multilingual learner outcomes associated with linguistically responsive science instruction",
+      "date": "2026-08-21",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2026.2695519",
+      "title": "A systematic literature review of embodied cognition in k-12 STEM education: mapping out the field",
+      "date": "2026-07-05",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2026.2688670",
+      "title": "Design and effectiveness of professional development programmes to support teachers in promoting students’ scientific inquiry competencies: a critical and systematic review of empirical studies",
+      "date": "2026-06-23",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2026.2654793",
+      "title": "Science education’s responses to misinformation: a scoping review",
+      "date": "2026-04-23",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2025.2604954",
+      "title": "Fostering multiliteracies pedagogy in K12 science and mathematics: a systematic review (2010–2024)",
+      "date": "2026-01-01",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2025.2578091",
+      "title": "Do generative artificial intelligence (GenAI) and science education mix? A systematic review of the literature",
+      "date": "2025-10-27",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2025.2576976",
+      "title": "A systematic review of science outreach: characteristics and research quality",
+      "date": "2025-10-24",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2025.2576997",
+      "title": "Student engagement in constructing computer models in K-12 science education: a systematic review",
+      "date": "2025-10-23",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2025.2563946",
+      "title": "Context-based science education to promote diversity-equity-inclusion – a systematic literature review on the understanding of context in science education",
+      "date": "2025-10-08",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2025.2563997",
+      "title": "Introducing sociopolitical approaches to science education: an integrative review of the concept of subjectivity in science curricula and continuous professional development programmes",
+      "date": "2025-09-22",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2025.2493990",
+      "title": "The design of science teaching and learning tasks with modelling potential",
+      "date": "2025-04-22",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2025.2481356",
+      "title": "A decade of scientific and engineering practices: a scoping review",
+      "date": "2025-03-26",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2025.2478355",
+      "title": "A proposed typology of NOS empirical research: trends and implications",
+      "date": "2025-03-24",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2025.2460927",
+      "title": "Exploring the phenomena of floating and sinking in science education literature: a systematic review",
+      "date": "2025-02-07",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2025.2455334",
+      "title": "Educational robotics in physics education: a systematic review",
+      "date": "2025-01-24",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2024.2442243",
+      "title": "Rooting out teaching-learning difficulties of plant nutrition: a systematic literature review",
+      "date": "2024-12-24",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2024.2434797",
+      "title": "Analogy competence for science teachers",
+      "date": "2024-12-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2024.2405229",
+      "title": "Vision III of scientific literacy and science education: an alternative vision for science education emphasising the ethico-socio-political and relational-existential",
+      "date": "2024-11-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2024.2415246",
+      "title": "Establishing common ground in empirical research on science teachers’ lesson planning competence: a scoping review",
+      "date": "2024-10-25",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2024.2412456",
+      "title": "Students’ values in science education: a scoping review",
+      "date": "2024-10-25",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2024.2417157",
+      "title": "Towards expansive model-based teaching: A systematic synthesis of modelling pedagogies in science education literature",
+      "date": "2024-10-17",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2024.2397300",
+      "title": "IF science AND making AND computing: Insights for project-based learning and primary science curriculum design",
+      "date": "2024-09-19",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2024.2395206",
+      "title": "Students’ ideas about the scientific underpinnings of climate change: a systematic review of the literature",
+      "date": "2024-09-05",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2024.2388931",
+      "title": "Science capital as a lens for studying science aspirations – a systematic review",
+      "date": "2024-08-08",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2024.2344988",
+      "title": "Critical scientific and environmental literacies: a systematic and critical review",
+      "date": "2024-05-13",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2024.2313903",
+      "title": "Queer individuals’ experiences in STEM learning and working environments",
+      "date": "2024-02-29",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2023.2248436",
+      "title": "Inquiry-based chemistry education: a systematic review",
+      "date": "2023-08-28",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2023.2207147",
+      "title": "Metacognitively ALERT in science: literature synthesis of a hierarchical framework for metacognition and preliminary evidence of its viability",
+      "date": "2023-05-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2023.2207148",
+      "title": "Inquiry-based science education in science teacher education: a systematic review",
+      "date": "2023-04-27",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2023.2188704",
+      "title": "Language challenges and coping strategies in English Medium Instruction (EMI) science classrooms: a critical review of literature",
+      "date": "2023-03-10",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2023.2188703",
+      "title": "Unpacking readiness for elementary science teaching: what preservice teachers bring and how that can be shaped through teacher education",
+      "date": "2023-03-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2022.2154997",
+      "title": "A scoping review of interventions in primary science education",
+      "date": "2022-12-22",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2022.2156198",
+      "title": "Towards responsive mediations in guided visits to non-formal science education settings",
+      "date": "2022-12-15",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2022.2138151",
+      "title": "Learners’ challenges in understanding and performing experiments: a systematic review of the literature",
+      "date": "2022-11-13",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2022.2108644",
+      "title": "Key features of teacher identity: a systematic meta-review study with special focus on teachers of science or science-related subjects",
+      "date": "2022-08-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2022.2082680",
+      "title": "Immersive virtual reality for science learning: Design, implementation, and evaluation",
+      "date": "2022-07-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2022.2090125",
+      "title": "A systematic review of research on laboratory work in secondary school",
+      "date": "2022-06-23",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2022.2057732",
+      "title": "Effects of games in STEM education: a meta-analysis on the moderating role of student background characteristics",
+      "date": "2022-03-29",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "meta-analysis"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2022.2050518",
+      "title": "Emeritus Professor J. F. Donnelly",
+      "date": "2022-03-06",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2022.2029305",
+      "title": "Students need more practice with spatial thinking in geoscience education: a systematic review of the literature",
+      "date": "2022-02-17",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.2011589",
+      "title": "Climate change education: the problem with walking away from disciplines",
+      "date": "2022-01-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.2004005",
+      "title": "Undergraduate students’ approaches to learning biology: a systematic review of the literature",
+      "date": "2021-11-26",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.2004006",
+      "title": "Response of science learners to contradicting information: a review of research",
+      "date": "2021-11-17",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.1963579",
+      "title": "Towards a better understanding of conceptual difficulties in introductory quantum physics courses",
+      "date": "2021-09-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.1969168",
+      "title": "Understanding the conditions informing successful STEM clubs: What does the evidence base tell us?",
+      "date": "2021-08-19",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.1963580",
+      "title": "A systematic review of computational thinking in science classrooms",
+      "date": "2021-08-02",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.1944716",
+      "title": "Supporting Secondary Students’ Morality Development in Science Education",
+      "date": "2021-06-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.1933354",
+      "title": "The effects of flipped classrooms on K-16 students’ science and math achievement: a systematic review",
+      "date": "2021-06-15",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.1913321",
+      "title": "Hand drawing as a tool to facilitate understanding in undergraduate human biology: a critical review of the literature and future perspectives",
+      "date": "2021-04-08",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.1897931",
+      "title": "Characterising immersive argument-based inquiry learning environments in school-based education: a systematic literature review",
+      "date": "2021-03-13",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.1897932",
+      "title": "What you find depends on how you see: examining asset and deficit perspectives of preservice science teachers’ knowledge and learning",
+      "date": "2021-03-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2021.1897930",
+      "title": "A bibliometric and descriptive analysis of inclusive education in science education",
+      "date": "2021-03-07",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1824472",
+      "title": "Domain of validity framework: a new instructional theory for addressing students’ preconceptions in science and engineering",
+      "date": "2020-10-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1824473",
+      "title": "PISA: a political project and a research agenda",
+      "date": "2020-09-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1799621",
+      "title": "Middle and high school science teacher identity considered through the lens of the social identity approach: a systematic review of the literature",
+      "date": "2020-07-28",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1792678",
+      "title": "Identifying precursory concepts in evolution during early childhood – a systematic literature review",
+      "date": "2020-07-20",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1766826",
+      "title": "The role of visualisation in science: a response to “Science teachers’ use of visual representations”",
+      "date": "2020-05-20",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1755803",
+      "title": "Teacher noticing in science education: do you see what I see?",
+      "date": "2020-05-19",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1757244",
+      "title": "Probability-related naïve ideas across physics topics",
+      "date": "2020-05-12",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1755802",
+      "title": "Transdisciplinarity in STEM education: a critical review",
+      "date": "2020-05-12",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1744796",
+      "title": "Models of conceptual change in science learning: establishing an exhaustive inventory based on support given by articles published in major journals",
+      "date": "2020-04-17",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1735757",
+      "title": "Applying machine learning in science assessment: a systematic review",
+      "date": "2020-03-18",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1736379",
+      "title": "Bringing environmental identity research into the classroom context: examining the theoretical foundations influencing its current use in the literature",
+      "date": "2020-03-15",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1735758",
+      "title": "A meta-analysis on the relationship between school characteristics and student outcomes in science and maths – evidence from large-scale studies",
+      "date": "2020-03-10",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "meta-analysis"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1735822",
+      "title": "A systematic review of trends and findings in research employing drawing assessment in science education",
+      "date": "2020-03-09",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1735756",
+      "title": "Moving beyond the agency-structure dialectic in pre-collegiate science education: positionality, engagement, and emergence",
+      "date": "2020-02-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2020.1733183",
+      "title": "Teaching biology in schools: global research, issues and trends",
+      "date": "2020-02-25",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2019.1722420",
+      "title": "Impact of serious games on science learning achievement compared with more conventional instruction: an overview and a meta-analysis",
+      "date": "2020-02-11",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "meta-analysis"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2019.1694792",
+      "title": "A categorisation of the terminological sources of student difficulties when learning chemistry",
+      "date": "2019-12-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2019.1658059",
+      "title": "Student-question-based inquiry in science education",
+      "date": "2019-09-12",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2019.1658058",
+      "title": "Experimental research into teaching innovations: responding to methodological and ethical challenges",
+      "date": "2019-09-09",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2019.1645533",
+      "title": "Self-concept research in science and technology education – theoretical foundation, measurement instruments, and main findings",
+      "date": "2019-07-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2018.1598048",
+      "title": "Modelling energy transfers between systems to support energy knowledge in use",
+      "date": "2019-04-19",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2018.1598054",
+      "title": "Towards a framework for effective instructional explanations in science teaching",
+      "date": "2019-04-15",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2019.1601393",
+      "title": "Reflecting science education across diverse Asian contexts",
+      "date": "2019-04-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2019.1598036",
+      "title": "Making the case for a material-dialogic approach to science education",
+      "date": "2019-04-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2018.1442820",
+      "title": "Learning and engagement through natural history museums",
+      "date": "2018-03-15",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2018.1441842",
+      "title": "Exploring shifts in the characteristics of US government-funded science curriculum materials and their (unintended) consequences",
+      "date": "2018-03-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2018.1442900",
+      "title": "Encouraging a career in science: a research review of secondary schools’ effects on students’ STEM orientation",
+      "date": "2018-02-24",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2018.1443364",
+      "title": "Considering the global picture of engineering education",
+      "date": "2018-02-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2017.1400229",
+      "title": "Eclectic perspectives on the preparation of informal science educators",
+      "date": "2017-11-07",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2017.1392731",
+      "title": "Teaching for genetics literacy in the post-genomic era",
+      "date": "2017-11-06",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2017.1392735",
+      "title": "Controlling the variables relating to chemistry teaching and the training of chemistry teachers",
+      "date": "2017-10-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2017.1384649",
+      "title": "Use of the concept of Bildung in the international science education literature, its potential, and implications for teaching and learning",
+      "date": "2017-10-09",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2017.1319632",
+      "title": "University-level teaching of Anthropogenic Global Climate Change (AGCC) via student inquiry",
+      "date": "2017-04-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2017.1305543",
+      "title": "Making learning interesting and its application to the science classroom",
+      "date": "2017-03-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2016.1275380",
+      "title": "The promise and the promises of Making in science education",
+      "date": "2017-01-20",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1080/03057267.2016.1266813",
+      "title": "Why science education for diversity?",
+      "date": "2016-12-26",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    }
+  ]
 }

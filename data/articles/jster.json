@@ -1,0 +1,2191 @@
+{
+  "journal_id": "jster",
+  "updated_at": "2026-12-25T05:46:00+00:00",
+  "window_start": "2016-12-25",
+  "window_end": "2026-12-25",
+  "source": "Crossref REST API",
+  "queried_issn": "2520-8713",
+  "status": "complete-10y",
+  "article_count": 193,
+  "articles": [
+    {
+      "doi": "10.1007/s41979-026-00200-8",
+      "title": "A Two-Framework Analytic Approach to Instructional Change Processes and Barriers: A Methodological Illustration",
+      "date": "2026-11-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00192-5",
+      "title": "Mathematics as a Dynamic and Accessible Body of Ideas in STEM Education",
+      "date": "2026-10-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00199-y",
+      "title": "From Overcoming Anxiety to Trusting All Learners: Early Childhood Educators’ Reflections on How Their STEM Beliefs Evolved Through Professional Learning",
+      "date": "2026-10-13",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00198-z",
+      "title": "Flexibility to Conformity: How Federal Grant Mechanisms May Unintentionally Result in the Convergence of STEM Education Program Designs",
+      "date": "2026-09-28",
+      "method": "qualitative",
+      "method_confidence": "low",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00197-0",
+      "title": "STEM Integration: Insights from Problems Posed by Prospective Elementary School Teachers",
+      "date": "2026-09-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00195-2",
+      "title": "Action Orientation, Goal Orientation, and Subjective Academic Success in Computer Science Programs: Gender-Specific Patterns Among First-Year Students",
+      "date": "2026-09-03",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00190-7",
+      "title": "Personal, Behavioral, and Environmental Influences on Biology Student Persistence: A Person-Centered K-Medoids Clustering Approach",
+      "date": "2026-09-03",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00196-1",
+      "title": "The Effects of Augmented Reality-Supported Geometry Learning Integrated with 5E Instructional Model on Primary School Students’ Geometric Thinking Skills, Achievement, and Anxiety",
+      "date": "2026-08-31",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00194-3",
+      "title": "Beyond the Acronym: STEM Education as a Flourishing Academic Field",
+      "date": "2026-08-31",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00193-4",
+      "title": "From Motivation to Engagement: Examining Situated Expectancy-Value Constructs in Relation to Undergraduate STEM Engagement",
+      "date": "2026-08-19",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00189-0",
+      "title": "Exploring Enhancement of Student Learning Outcomes by Redefining Problem Generation in Mechanical Engineering Using Generative AI",
+      "date": "2026-08-17",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00187-2",
+      "title": "Empowering Early Researchers: A Simple Innovation Helps Undergraduates Overcome Challenges Related to Participating in High-Demand STEM Research",
+      "date": "2026-08-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00191-6",
+      "title": "The Effects of Learner Choice and Concept Map Format on Student Learning Outcomes in Undergraduate STEM Education",
+      "date": "2026-08-06",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00188-1",
+      "title": "Surveying First-Year STEM Students’ Self-Reported Knowledge, Skills, and Attitudes Towards Teamwork",
+      "date": "2026-07-21",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00186-3",
+      "title": "What’s on Their Minds? Salient Motivational Benefits and Challenges of STEM Careers Perceived by Black and Hispanic High School Girls and Boys",
+      "date": "2026-05-26",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00184-5",
+      "title": "Evolution of High-Impact Journals in Education and Educational Research",
+      "date": "2026-05-26",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00185-4",
+      "title": "Exploring the Nexus of Teaching and Research Productivity in a Research-Intensive University among STEM Faculty",
+      "date": "2026-04-21",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00180-1",
+      "title": "Effects of Integrated STEM Learning Activities on Student Engagement",
+      "date": "2026-04-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00183-6",
+      "title": "Theory Informed Intervention and Evaluation: A Study of a Phenomena-Based Science Outreach Program on Students’ Science Interest",
+      "date": "2026-03-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00181-8",
+      "title": "Identifying Factors Contributing to PhD Students Thesis Completion and Non—Completion in STEM: A Gender Perspective from a Nigerian University",
+      "date": "2026-03-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00178-9",
+      "title": "Reconceptualizing college STEM pathways: is “leaving STEM” the problem?",
+      "date": "2026-02-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-026-00182-7",
+      "title": "Revisiting Self-Regulation, Math Self-Efficacy, and Mathematics Anxiety With a Sample of University Students in the United States: A Structural Equation Model of Mathematics Anxiety",
+      "date": "2026-02-10",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00173-0",
+      "title": "The Influence of Motivational Climate on Students’ Learning and Motivation in College STEM Lab Courses",
+      "date": "2026-02-03",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00171-2",
+      "title": "Exploring the Factors Influencing Artificial Intelligence Adoption among Gen Z University Students: the Role of Self-Efficacy and Perceived Trust",
+      "date": "2026-01-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00179-8",
+      "title": "Enhancing Teamwork Skills in STEM Education: A Theory of Planned Behavior-Based Intervention Study",
+      "date": "2026-01-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00176-x",
+      "title": "Identifying as a “STEM Person”: Examining Students’ STEM-Focused High School Experiences",
+      "date": "2026-01-05",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00166-z",
+      "title": "A Systematic Review Mapping of AI Literacy Progression in K–12",
+      "date": "2026-01-05",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00165-0",
+      "title": "Gender as a Moderator in the Relationship Between Teamwork, Grit, and Students’ Achievement in Robotics Programming",
+      "date": "2026-01-05",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00174-z",
+      "title": "Modeling STEM Career Orientation Amongst Bilingual Students: A Multilevel Structural Equation Approach",
+      "date": "2025-12-19",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00167-y",
+      "title": "A Historical Review of STEM Education Policy Recommendations in the United States",
+      "date": "2025-12-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00175-y",
+      "title": "Relationships among Students’ Perceptions of Motivational Climate, Course Motivation, and Effort in Undergraduate STEM Courses",
+      "date": "2025-12-05",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00162-3",
+      "title": "The Complex STEM Identity Development of Middle School Girls in a Culturally Infused Afterschool Program",
+      "date": "2025-12-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00177-w",
+      "title": "The Role of Motivation and Parental Encouragement in Promoting Students’ Career Interest in STEM",
+      "date": "2025-11-13",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00172-1",
+      "title": "Enhancing Children’s Self-Regulation Skills in STEM Learning Environments",
+      "date": "2025-11-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00170-3",
+      "title": "Exploring the Advantages of Rural Spaces for Teaching and Learning STEM: a Scoping Review of Research Exploring How Rural Social Spaces Enable STEM Education Practices",
+      "date": "2025-11-06",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00168-x",
+      "title": "Gendered Confidence Gaps and Empowering Future STEM Careers: Insights from Expectancy-Value Theory",
+      "date": "2025-11-06",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00169-w",
+      "title": "Examining Key Challenges in Undergraduate Engineering Students’ Decision-Making: Expert Perspectives Using the Fuzzy Delphi Method and Analytic Hierarchy Process",
+      "date": "2025-10-24",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00161-4",
+      "title": "Investigating Factors Influencing Rural High School Science Achievement",
+      "date": "2025-10-16",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00164-1",
+      "title": "Do Students Still Hold Stereotypical Views of STEM Careers? Comparison of Turkish and Australian Student Responses to a STEM Stereotypes Questionnaire",
+      "date": "2025-10-07",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00163-2",
+      "title": "STEM Teacher Identity and Agency: A Cross-Case Analysis of Four Teachers’ Actions for Equity in STEM",
+      "date": "2025-10-07",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00160-5",
+      "title": "Enhancing Learning Through Open-Access Contributions: Evaluating the Educational Value of Wikipedia-Based Assignments",
+      "date": "2025-09-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00159-y",
+      "title": "Active Learning Increases Gateway Engineering Course Outcomes and Closes Preparation Gap for Underrepresented Students",
+      "date": "2025-09-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00157-0",
+      "title": "Promoting Digital Transformation in STEM Education and Beyond",
+      "date": "2025-08-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00154-3",
+      "title": "Impact of Systematic Support in Teacher Education and Professional Development on Training-Teaching Alignment and Instructional Quality",
+      "date": "2025-07-25",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00156-1",
+      "title": "Examining the Associations Between Ethnic-Racial Identity, Career Outcome Expectations, and STEM Aspirations Among Black and Latine Adolescents",
+      "date": "2025-07-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00155-2",
+      "title": "Social Computational Literacy in Practice: A Framework Describing STEM Researchers’ Communication",
+      "date": "2025-07-22",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00153-4",
+      "title": "Conceptualization and Enactment of Equity in Active Learning: STEM Instructors’ Perspectives",
+      "date": "2025-06-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00152-5",
+      "title": "Examining Change in Non-calculus-Ready Students’ Engineering Self-Efficacy in an Introductory Course in Engineering Reasoning",
+      "date": "2025-06-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00149-0",
+      "title": "Mapping STEM Gender Disparities: A Scoping Review of the MENA Region",
+      "date": "2025-05-28",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00148-1",
+      "title": "The Crucial Roles of Campus Representation and Sense of Belonging of Undergraduates in Science, Technology, Engineering, and Math",
+      "date": "2025-04-29",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00147-2",
+      "title": "3D Modelling and Printing in Teacher Education: A Systematic Literature Review",
+      "date": "2025-03-31",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00146-3",
+      "title": "Understanding STEM Career Interest: STEM Experiences, Stereotypes, Self-efficacy, and Sense of Belonging",
+      "date": "2025-03-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00144-5",
+      "title": "Empowering STEM College Students: Exploring Influential Factors to Cultivate Career Adaptability",
+      "date": "2025-02-12",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00145-4",
+      "title": "The Relationship of Discrimination, Cultural Congruity, and Identity with Psychological Distress in Undergraduate STEM Students",
+      "date": "2025-02-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00142-z",
+      "title": "Examining Black Students’ and Mentors’ Experiences in a Summer Engineering Experience for Kids Program",
+      "date": "2025-02-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-025-00143-6",
+      "title": "Mismeasuring STEM?: Assessing STEM Course Taking Among US Bachelor’s Degree Graduates",
+      "date": "2025-02-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00140-1",
+      "title": "A Systematic Review of STEM Interventions in Rural Education: July 2013 to June 2023",
+      "date": "2024-12-20",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00141-0",
+      "title": "From Resistance to Acceptance: The Role of Higher Education in the Integration of STEM Education for Sustainable Development",
+      "date": "2024-12-13",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00138-9",
+      "title": "Six Years of Development: Setting the Stage for the Journal’s New Phase",
+      "date": "2024-12-09",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00139-8",
+      "title": "Student Thinking in Non-formal STEM Contexts",
+      "date": "2024-11-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00137-w",
+      "title": "Cultivating STEM Identity and Dispositions: Using Virtual STEM Role Models in High School",
+      "date": "2024-11-25",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00136-x",
+      "title": "Comparing the Efficacy of Two Inclusivity Interventions on Willingness to Invest in Female- Versus Male-Led STEM and Non-STEM Companies",
+      "date": "2024-10-22",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00134-z",
+      "title": "Measuring Career Aspirations in Science, Technology, Engineering, Mathematics and Education",
+      "date": "2024-10-14",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00135-y",
+      "title": "Classroom Interactions Facilitate a Sense of Belonging in Remote STEM Classes: Lessons from a Large-Scale Quantitative Study",
+      "date": "2024-10-01",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00133-0",
+      "title": "How to Support Teacher Learning of Integrated STEM Curriculum Design",
+      "date": "2024-09-26",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00132-1",
+      "title": "Artificial Intelligence Tools Usage: A Structural Equation Modeling of Undergraduates’ Technological Readiness, Self-Efficacy and Attitudes",
+      "date": "2024-09-23",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00131-2",
+      "title": "Towards Defining STEM Professional Identity: A Qualitative Survey Study",
+      "date": "2024-08-26",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00122-3",
+      "title": "Examining the Unexpected: The Occurrence and Impact of Chance Events on Life Science Graduate Students’ Career Intentions",
+      "date": "2024-07-25",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00130-3",
+      "title": "The Relations Among Students’ Digital Accessibility, Digital Competence, Self-Efficacy for Self-Direction in Learning and Self-Rated Performance in Engineering Virtual Laboratories",
+      "date": "2024-07-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00129-w",
+      "title": "STEM Career Choices for K–12 Students and the Influencing Factors—A Comparison of Students in Different Support Programs",
+      "date": "2024-06-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "experiment"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00127-y",
+      "title": "Alternative Pedagogies to Advance Equity in Undergraduate STEM Courses: A Systematic Review of Research",
+      "date": "2024-06-26",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00124-1",
+      "title": "Factors Associated with STEM Career Expectations of Greek 15-Year-Old Students",
+      "date": "2024-06-17",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00125-0",
+      "title": "The Role of Mathematics and Science Expectancy-Value Attitudes in Students’ STEM Course-Taking and Major Choices",
+      "date": "2024-06-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00128-x",
+      "title": "A Qualitative Analysis of South African Pre-service Life Sciences Teachers’ Behavioral Intentions for Integrating AI in Teaching",
+      "date": "2024-06-11",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00126-z",
+      "title": "Comparing STEM and Non-STEM Teachers’ Self-Efficacy in Multicultural Classrooms: Insights from TALIS 2018 U.S. Data",
+      "date": "2024-06-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00123-2",
+      "title": "Benefits of Work-Related Experiences and Their Impact on Career Competencies for STEM Students",
+      "date": "2024-05-06",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00121-4",
+      "title": "Exploring Factors That Support Pre-service Teachers’ Engagement in Learning Artificial Intelligence",
+      "date": "2024-04-12",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00119-y",
+      "title": "Examining Educational and Career Transition Points Among a Diverse, Virtual Mentoring Network",
+      "date": "2024-04-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00117-0",
+      "title": "Computational Thinking During a Short, Authentic, Interdisciplinary STEM Experience for Elementary Students",
+      "date": "2024-04-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00120-5",
+      "title": "“I Don’t Back Away from a Fight”: Examining First Year Undergraduate Latinas’ Perseverance in STEM",
+      "date": "2024-03-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00118-z",
+      "title": "“No, This Is Not My Boyfriend’s Computer”: Elevating the Voices of Youth in STEM Education Research Leveraging Photo-Elicitation",
+      "date": "2024-03-22",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-024-00116-1",
+      "title": "“It Just Makes It Feel Like You’re Not Alone”: A Qualitative Study of a Social Support Group for High-Achieving, Low-Income STEM Majors",
+      "date": "2024-01-24",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00115-8",
+      "title": "Research Trends and Readership Growth: a Brief Review of the Journal’s First Five Years",
+      "date": "2023-12-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00114-9",
+      "title": "Encouraging Young Women into STEM Careers: A Study Comparing Career Intention of Female STEM Students in China and Scotland",
+      "date": "2023-12-01",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00113-w",
+      "title": "How Can Emerging Technologies Impact STEM Education?",
+      "date": "2023-11-16",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00112-x",
+      "title": "A Systematic Review of AI-Driven Educational Assessment in STEM Education",
+      "date": "2023-11-09",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00111-y",
+      "title": "The Relationship Between Attitude Towards STEM Education, Self-Efficacy in STEM Education, and Constructivist Beliefs of Early Childhood Teachers",
+      "date": "2023-11-09",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00110-z",
+      "title": "Barbie, I Can(’t) be a Computer Engineer: the Impact of Barbie Text and Images on Girls’ Computing Performance",
+      "date": "2023-10-26",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00109-6",
+      "title": "Practice-Based Teacher Education Benefits Graduate Trainees and Their Students Through Inclusive and Active Teaching Methods",
+      "date": "2023-10-16",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00108-7",
+      "title": "“I Could Feel a Kind of Keen Air of Excitement”: Using IVR to Foster Girls’ Confidence, Interest, and Engagement in STEAM",
+      "date": "2023-10-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00107-8",
+      "title": "Undergraduate Research Experience and Post-graduate Achievement Among Students from Underrepresented Groups in STEM",
+      "date": "2023-09-06",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00105-w",
+      "title": "A Mathematics Educator Walks into a Physics Class: Identifying Math Skills in Students’ Physics Problem-Solving Practices",
+      "date": "2023-08-31",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00103-y",
+      "title": "“What Are You Doing Here?”: Examining Minoritized Undergraduate Student Experiences in STEM at a Minority Serving Institution",
+      "date": "2023-07-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00104-x",
+      "title": "Meta Mentoring: Mentors’ Reflections on Mentoring",
+      "date": "2023-07-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00101-0",
+      "title": "Requiring Mobile Devices in the Classroom: the Use of Web-Based Polling Does Not Lead to Increased Levels of Distraction",
+      "date": "2023-07-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00102-z",
+      "title": "The company you keep: Effect of close social subgroup influence on STEM degree persistence at a small liberal arts college",
+      "date": "2023-06-22",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00100-1",
+      "title": "Teacher Re-novicing on the Path to Integrating Computational Thinking in High School Physics Instruction",
+      "date": "2023-06-14",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00097-7",
+      "title": "Researching Computational Thinking in Early Childhood STE(A)M Education Context: A Descriptive Review on the State of Research and Future Directions",
+      "date": "2023-05-25",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00096-8",
+      "title": "The Importance of STEM Sense of Belonging and Academic Hope in Enhancing Persistence for Low-Income, Underrepresented STEM Students",
+      "date": "2023-05-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00095-9",
+      "title": "Using Immersive Virtual Reality in an Online Biology Course",
+      "date": "2023-05-12",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00099-5",
+      "title": "Predicting STEM Major Choice: a Machine Learning Classification and Regression Tree Approach",
+      "date": "2023-05-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00094-w",
+      "title": "“Programming Is Not That Hard!” When a Science Center Visit Increases Young Women’s Programming Ability Beliefs",
+      "date": "2023-05-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "experiment"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00098-6",
+      "title": "Have You Ever Seen a Robot? An Analysis of Children’s Drawings Between Technology and Science Fiction",
+      "date": "2023-05-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "survey"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00084-4",
+      "title": "The Effect of Automated Error Message Feedback on Undergraduate Physics Students Learning Python: Reducing Anxiety and Building Confidence",
+      "date": "2023-04-27",
+      "method": "mixed",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00091-z",
+      "title": "Collective Argumentation in Integrated Contexts: A Typology of Warrants Contributed in Mathematics and Coding Arguments",
+      "date": "2023-04-20",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00093-x",
+      "title": "Investigating Preservice Secondary Teachers’ Understanding and Enactment of the Standards-Based Practices During Microteaching",
+      "date": "2023-04-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00092-y",
+      "title": "Examining the Use of Emerging Technologies in Schools: a Review of Artificial Intelligence and Immersive Technologies in STEM Education",
+      "date": "2023-04-03",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00089-7",
+      "title": "STEM Teacher Professional Learning Through Immersive STEM Learning Placements in Industry: a Systematic Literature Review",
+      "date": "2023-03-07",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00090-0",
+      "title": "The Impact of In- and Out-of-School Learning Experiences in the Development of Students’ STEM Self-Efficacies and Career Intentions",
+      "date": "2023-02-17",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00087-9",
+      "title": "Characterising the Literature on the Teaching and Learning of System Thinking and Complexity in STEM Education: a Bibliometric Analysis and Research Synthesis",
+      "date": "2023-01-31",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00088-8",
+      "title": "Is the Universe Infinite? Characterising a Hierarchy of Reasoning in Student Conceptions of Cosmology Concepts Using Open-Ended Surveys",
+      "date": "2023-01-26",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00086-w",
+      "title": "Perceptions of Brilliance, Intelligence, Ability, and Interest: Understanding First-year Students’ Inclinations Towards STEM Pathways",
+      "date": "2023-01-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-023-00085-x",
+      "title": "Comparing the Efficacy of Two Forms of Self-Affirmation to Reduce Stereotype Threat Effects on Women’s Math Performance",
+      "date": "2023-01-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00083-5",
+      "title": "How Undergraduates Historically Underrepresented in Biomedical Sciences Value Multiple Components of a Research Training Program",
+      "date": "2023-01-03",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00082-6",
+      "title": "Assessing Confidence and Certainty of Students in an Undergraduate Linear Algebra Course",
+      "date": "2023-01-03",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00081-7",
+      "title": "Trends in Highly Cited Empirical Research in STEM Education: a Literature Review",
+      "date": "2022-12-07",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00080-8",
+      "title": "Effects of Out-of-School STEM Learning Environments on Student Interest: a Critical Systematic Literature Review",
+      "date": "2022-12-05",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00079-1",
+      "title": "Strategies to Address Gendered Racism in Science Research Careers: a Scoping Review",
+      "date": "2022-10-26",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00078-2",
+      "title": "‘More than Robots’: Reviewing the Impact of the FIRST® LEGO® League Challenge Robotics Competition on School Students’ STEM Attitudes, Learning, and Twenty-First Century Skill Development",
+      "date": "2022-10-24",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00076-4",
+      "title": "Math Attitudes, Engagement, and Performance of High School Students on High and Low-stakes Tests of Statistics Knowledge",
+      "date": "2022-10-20",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00075-5",
+      "title": "The Facilitator Model: Investigating a Novel Dual Credit Experience for Open-Ended Design Coursework",
+      "date": "2022-10-13",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00077-3",
+      "title": "Examining Changes in Teachers’ Beliefs Toward Integrating Computational Thinking to Teach Literacy and Math Concepts in Grades K-2",
+      "date": "2022-10-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00074-6",
+      "title": "Elevating the Journal’s Impact With International Reach",
+      "date": "2022-09-09",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00073-7",
+      "title": "Building a Community of Practice: a Case Study of Introductory College Chemistry Students",
+      "date": "2022-08-26",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00072-8",
+      "title": "“I’ve Always Loved Science”: a Qualitative Exploration of Rural College Students’ STEM Interest Development and Maintenance",
+      "date": "2022-06-10",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00071-9",
+      "title": "Student Agency in a High School Computer Science Course",
+      "date": "2022-06-06",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00070-w",
+      "title": "Activities and Experiences of Children and Makerspace Coaches During After-School and School Programs in a Public Library Makerspace",
+      "date": "2022-04-26",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00069-3",
+      "title": "Recognition Matters: the Role of Informal Science Education Programs in Developing Girls’ Science Identity",
+      "date": "2022-04-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00067-5",
+      "title": "Elementary Students’ Mathematics Identity: Findings from a Longitudinal Study in an Out-of-School Setting",
+      "date": "2022-03-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "longitudinal"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00068-4",
+      "title": "Closing the Gender Gap in Natural Hazards Education for Young Adults",
+      "date": "2022-03-16",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-022-00066-6",
+      "title": "Fifth-grade Students’ Quantitative Modeling in a STEM Investigation",
+      "date": "2022-02-28",
+      "method": "quantitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00065-z",
+      "title": "Development and Validation of a Concept Inventory for Earth System Thinking Skills",
+      "date": "2022-01-08",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00064-0",
+      "title": "Developing the Journal as a Place for Sharing Frontier and High-Quality Research in STEM Education",
+      "date": "2021-11-24",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00063-1",
+      "title": "An Exploration of Perceptions of Justice in a Career-Forward Undergraduate Chemistry Laboratory Course",
+      "date": "2021-11-11",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00062-2",
+      "title": "Impact of Argumentation-Based STEM Activities on Ongoing STEM Motivation",
+      "date": "2021-10-20",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00061-3",
+      "title": "Supporting Teaching and Learning Reform in College Mathematics: Finding Value in Communities of Practice",
+      "date": "2021-10-19",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00060-4",
+      "title": "Mono- and Multi-Representational Learning of the Covariational Aspect of Functional Thinking",
+      "date": "2021-08-31",
+      "method": "mixed",
+      "method_confidence": "low",
+      "designs": [
+        "experiment"
+      ],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00058-y",
+      "title": "Students’ Use of Computational Thinking Practices in an Undergraduate Biology-Engineering Course",
+      "date": "2021-08-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00059-x",
+      "title": "STEM Pipeline: Mathematics Beliefs, Attitudes, and Opportunities of Racial/Ethnic Minority Girls",
+      "date": "2021-07-29",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00057-z",
+      "title": "Improved and Sustained Graduate Programs Diversity Outcomes: a 10-year Analysis and Summary of the Brown University IMSD Program",
+      "date": "2021-07-08",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00056-0",
+      "title": "Realizing STEM’s Potential and Promise:",
+      "date": "2021-07-08",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00054-2",
+      "title": "Connecting Activity Implementation Characteristics to Student Buy-In Toward and Utilization of Formative Assessments Within Undergraduate Biology Courses",
+      "date": "2021-06-08",
+      "method": "qualitative",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00055-1",
+      "title": "An Examination of Inclusivity and Support for Diversity in STEM Fields",
+      "date": "2021-06-07",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00050-6",
+      "title": "Why Females Choose STEM Majors: Understanding the Relationships Between Major, Personality, Interests, Self-Efficacy, and Anxiety",
+      "date": "2021-05-18",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00053-3",
+      "title": "Factors Influencing Student STEM Learning: Self-Efficacy and Outcome Expectancy, 21st Century Skills, and Career Awareness",
+      "date": "2021-05-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-021-00049-z",
+      "title": "Mapping Patterns of Student Engagement Using Cluster Analysis",
+      "date": "2021-04-12",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00046-8",
+      "title": "Across the Urban Divide: STEM Pipeline Engagement among Nonmetropolitan Students",
+      "date": "2021-03-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00048-6",
+      "title": "The Efficacy of a Blended Peer Mentoring Experience for Racial and Ethnic Minority Women in STEM Pilot Study: Academic, Professional, and Psychosocial Outcomes for Mentors and Mentees",
+      "date": "2021-01-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00047-7",
+      "title": "Developing the FILL+ Tool to Reliably Classify Classroom Practices Using Lecture Recordings",
+      "date": "2021-01-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00045-9",
+      "title": "Transitioning from Teaching to Mentoring: Supporting Students to Adopt Mentee Roles",
+      "date": "2020-12-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00039-7",
+      "title": "From High School to College Calculus: Beliefs about Sense-Making and Mistakes",
+      "date": "2020-10-06",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00040-0",
+      "title": "Following in their Footsteps: the Relationship Between Parent STEM Occupation and Student STEM Coursetaking in High School",
+      "date": "2020-09-16",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00042-y",
+      "title": "Stepping Carefully: Thinking Through the Potential Pitfalls of Integrated STEM",
+      "date": "2020-08-31",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00044-w",
+      "title": "On Computational Thinking and STEM Education",
+      "date": "2020-08-19",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00043-x",
+      "title": "Online and in-Person Delivery of Upper Division Lecture Courses in Undergraduate Life Sciences Degree Programs Leads to Equivalent Post-Graduate Degree Outcomes",
+      "date": "2020-07-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00041-z",
+      "title": "Limited Support for Use of a Social-Belonging Intervention with First-Year Engineering Students",
+      "date": "2020-07-23",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00034-y",
+      "title": "Youths’ and Adults’ Identity in STEM: a Systematic Literature Review",
+      "date": "2020-06-30",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [
+        "systematic-review"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00038-8",
+      "title": "Using the Reasoned Action Approach to Predict Active Teaching Behaviors in College STEM Courses",
+      "date": "2020-06-17",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00037-9",
+      "title": "Beyond Student Factors: a Study of the Impact on STEM Career Attainment",
+      "date": "2020-06-17",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00036-w",
+      "title": "Coordinating Transitions: Exploring the STEM Institution from the Standpoint of Freshman and Transfer Undergraduate Women",
+      "date": "2020-06-03",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00033-z",
+      "title": "Contextualizing Math-Related Strengths and Math Achievement: Positive Math Orientations, Social Supports and the Moderating Effects of Prior Math Knowledge",
+      "date": "2020-05-28",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00030-2",
+      "title": "Computational Thinking Is More about Thinking than Computing",
+      "date": "2020-05-18",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00032-0",
+      "title": "Using a Multifaceted Robotics-Based Intervention to Increase Student Interest in STEM Subjects and Careers",
+      "date": "2020-05-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00029-9",
+      "title": "Validity Evidence in Science Achievement Assessments Found in a Sample of Published Research Articles on Science Teaching",
+      "date": "2020-05-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00031-1",
+      "title": "Undergraduate Student Concerns in Introductory STEM Courses: What They Are, How They Change, and What Influences Them",
+      "date": "2020-04-29",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00028-w",
+      "title": "The Next Generation for Manufacturing Competitiveness?: Investigating the Influence of Industry-Driven Outreach on Children Career Perceptions",
+      "date": "2020-02-12",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-020-00027-x",
+      "title": "Lowering Barriers for Accessing Sensor Data in Education: Lessons Learned from Teaching Multimodal Learning Analytics to Educators",
+      "date": "2020-01-29",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00024-9",
+      "title": "STEM Near Peer Mentoring for Secondary School Students: a Case Study of University Mentors’ Experiences with Online Mentoring",
+      "date": "2020-01-02",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [
+        "case-study"
+      ],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00026-7",
+      "title": "Navigating a Career in Academia: Insights from Emeriti Engineering Faculty",
+      "date": "2019-12-17",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00025-8",
+      "title": "Cultivating Design Thinking of Middle School Girls through an Origami STEAM Project",
+      "date": "2019-12-03",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00023-w",
+      "title": "Meeting the Conditions for Diffusion of Teaching Innovations in a University STEM Department",
+      "date": "2019-11-20",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00022-x",
+      "title": "Examining Patterns in Teacher-Student Classroom Conversations during STEM Lessons",
+      "date": "2019-11-20",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": true,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00021-y",
+      "title": "Reducing Racial and Gender Gaps in Mathematics Attitudes: Investigating the Use of Instructional Strategies in Inclusive STEM High Schools",
+      "date": "2019-11-14",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00020-z",
+      "title": "Design and Design Thinking in STEM Education",
+      "date": "2019-10-30",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00018-7",
+      "title": "STEM Identity Exploration through an Immersive Learning Environment",
+      "date": "2019-08-08",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00019-6",
+      "title": "Results from a 14-Year Intervention Program Designed to Impact Pursuit of a PhD in Research among Underrepresented Students in STEM Disciplines",
+      "date": "2019-08-06",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00017-8",
+      "title": "Kindergarten Teachers’ Attitudes toward and Confidence for Integrated STEM Education",
+      "date": "2019-07-24",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00016-9",
+      "title": "Conceptual Dynamics of Student Reasoning during Interviews Involving Discrepant Embodied Experiences",
+      "date": "2019-07-09",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00015-w",
+      "title": "Classroom Observations Indicate the Positive Impacts of Discipline-Based Professional Development",
+      "date": "2019-05-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00014-x",
+      "title": "On Thinking and STEM Education",
+      "date": "2019-02-27",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00013-y",
+      "title": "Expanding the Pipeline: the Effect of Participating in Project Lead the Way on Majoring in a STEM Discipline",
+      "date": "2019-02-20",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00011-0",
+      "title": "Like-Minded People: University-Based Interdisciplinary Collaborations in STEM Teacher Preparation Programs",
+      "date": "2019-02-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-019-00012-z",
+      "title": "Investigating School Climate and School Leadership Factors that Impact Secondary STEM Teacher Retention",
+      "date": "2019-02-01",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-018-0010-6",
+      "title": "From Teacher-Designer to Student-Researcher: a Study of Attitude Change Regarding Creativity in STEAM Education by Using Makey Makey as a Platform for Human-Centred Design Instrument",
+      "date": "2019-01-08",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-018-0009-z",
+      "title": "Journal for STEM Education Research – Promoting the Development of Interdisciplinary Research in STEM Education",
+      "date": "2018-11-12",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-018-0006-2",
+      "title": "Interpreting and Navigating Multiple Representations for Computational Thinking in a Robotics Programming Environment",
+      "date": "2018-11-06",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-018-0008-0",
+      "title": "An Investigation of Engineering Design Cognition and Achievement in Primary School",
+      "date": "2018-10-29",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-018-0007-1",
+      "title": "How to Foster Functional Thinking in Learning Environments Using Computer-Based Simulations or Real Materials",
+      "date": "2018-10-25",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-018-0005-3",
+      "title": "Bringing User Experience Design to Bear on STEM Education: A Narrative Literature Review",
+      "date": "2018-10-25",
+      "method": "review",
+      "method_confidence": "tentative",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-018-0002-6",
+      "title": "Spreading Teaching Innovations in Social Networks: the Bridging Role of Mentors",
+      "date": "2018-09-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-018-0001-7",
+      "title": "On Classroom Observations",
+      "date": "2018-09-05",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-018-0004-4",
+      "title": "A Comparative Analysis of the Use of Student Response Devices (“Clickers”) in University Learning Environments at a Large Southeastern University",
+      "date": "2018-09-04",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    },
+    {
+      "doi": "10.1007/s41979-018-0003-5",
+      "title": "Off Topic but on Point: Student Talk in an Undergraduate Geometry Classroom",
+      "date": "2018-08-10",
+      "method": "unknown",
+      "method_confidence": "none",
+      "designs": [],
+      "abstract_present": false,
+      "source": "Crossref",
+      "article_type": "journal-article"
+    }
+  ]
+}
