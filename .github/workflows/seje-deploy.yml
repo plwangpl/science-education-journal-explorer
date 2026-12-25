@@ -1,10 +1,17 @@
-
 name: SEJE · Sync metadata and publish Pages
 
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'README.md'
+      - 'DEVELOPMENT_NOTES_v0.6.md'
   workflow_dispatch:
+    inputs:
+      journal:
+        description: 'Optional journal ID; blank = all 35'
+        required: false
+        type: string
   schedule:
     - cron: '23 3 * * 1'  # Mon 03:23 UTC = 11:23 Taiwan
 
@@ -20,7 +27,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 65
+    timeout-minutes: 150
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -39,14 +46,21 @@ jobs:
         continue-on-error: true
         env:
           SEJE_CONTACT_EMAIL: ${{ secrets.SEJE_CONTACT_EMAIL }}
-        run: python scripts/update_articles.py
+          SEJE_JOURNAL: ${{ inputs.journal }}
+        run: |
+          if [ -n "$SEJE_JOURNAL" ]; then
+            python scripts/update_articles.py --journal "$SEJE_JOURNAL"
+          else
+            python scripts/update_articles.py
+          fi
 
       - name: Commit refreshed data
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/articles data/update-log.json
+          git add data/articles
+          if [ -f data/update-log.json ]; then git add data/update-log.json; fi
           if ! git diff --staged --quiet; then
             git commit -m "data: refresh SEJE publication records [skip ci]"
             git push
@@ -56,13 +70,17 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
           node --check assets/app.js
-          python -c "import json,pathlib; p=pathlib.Path('data/journals.json'); d=json.loads(p.read_text()); assert len(d['journals'])==15"
+          if [ -f scripts/validate_catalog.py ]; then
+            python scripts/validate_catalog.py
+          else
+            python -c "import json,pathlib; d=json.loads(pathlib.Path('data/journals.json').read_text()); assert len(d['journals'])==15, 'Install the v0.6 catalog validator with the updated files'"
+          fi
 
       - name: Prepare static site artifact
         run: |
           mkdir -p _site
           cp index.html _site/index.html
-          touch _site/.nojekyll
+          touch _site/.nojekyll  # no .nojekyll file is required in the repository
           cp -r assets data _site/
 
       - name: Configure Pages
