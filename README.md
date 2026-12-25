@@ -1,55 +1,33 @@
-# SEJE · GitHub Pages deployment package (v0.5.1)
+# SEJE v0.6 · 既有 GitHub Pages 儲存庫更新包
 
-**Purpose:** Deploy the v0.5 Science Education Journal Explorer interface as a standalone GitHub Pages **project site**, linked from Pei-Lun Wang's academic website. This package does not overwrite or modify the current academic site.
+目標：`plwangpl/science-education-journal-explorer`。保留 15 本原期刊，加入 20 本，合計 35 本。預設繁體中文，可切換英文。
 
-## 建議安裝位置
+**這是更新包，不是完整新站安裝包。請勿刪除既有儲存庫。** 為保護已同步的資料，本包刻意不含 `data/articles/` 或 `data/update-log.json`。原有已同步資料留在 GitHub；20 本新增期刊首次執行同步前顯示等待同步。同步程式會自動建立新期刊的 JSON。
 
-在 GitHub 帳號 `plwangpl` 新增公開儲存庫（repository）`science-education-journal-explorer`，並把**這個 ZIP 內的檔案放在該儲存庫根目錄**（不是把 ZIP 當成一個檔案上傳，也不是多包一層資料夾）。
+## 更新方式
 
-上線後預期工具網址：`https://plwangpl.github.io/science-education-journal-explorer/`（僅在確實建立並完成部署後才會存在）。
+1. 下載並解壓縮 ZIP，開啟既有 SEJE 儲存庫的 main 分支。
+2. **先執行第 3 步更新 workflow，再回來執行本步。** 在儲存庫根目錄 Add file → Upload files，上傳解壓縮後的 `index.html`、`assets/`、`data/`、`scripts/`、`tests/`、README.md 和 DEVELOPMENT_NOTES_v0.6.md。不要把 ZIP 當成一個檔案上傳，不要上傳外層資料夾；既有 `data/articles/` 不需更動。
+3. 特別注意 `.github/workflows/seje-deploy.yml`。GitHub 網頁可能不接受隱藏目錄的拖曳。請另外打開現有同名 workflow，以新版檔案全文替換後 Commit changes。**務必先替換 workflow 再上傳前端及資料**：舊版檢查固定為 15 本，會使新目錄部署測試失敗。新版 workflow 在新版驗證程式尚未上傳前，相容原有 15 本目錄，待整包上傳後自動改用 35 本檢查。不用刪除既有 Pages 設定。
+4. 上傳後，Actions 應自動部署。確認首頁顯示 35 本，舊期刊篇目仍可讀取。
+5. 進入 Actions → SEJE · Sync metadata and publish Pages → Run workflow。欄位 journal 留白同步全部 35 本。也可填入單一期刊 ID，例如 prper 先測試。同步時間取決於 Crossref，可能較先前明顯增加。
+6. 檢視 Actions 結果與 data/update-log.json；若單一期刊失敗，使用 journal ID 重試，不用重新上傳整包。每週一 11:23（台灣時間）排程同步。
+7. 既有網址不變：https://plwangpl.github.io/science-education-journal-explorer/
 
-建議先使用獨立 Repository，以免測試中的自動資料更新影響個人網站。工具左側的個人網站返回連結、電子郵件圖示、網站圖示、版權及 ChatGPT 協作署名均保留。
+## 資料與指標
 
-## 部署步驟
+- 使用 2025 年指標（2026 年發布）。截至 2026-12-25 的公開來源核對，保留前版具來源資料，補入本次公開來源；非訂閱版 JCR/Scopus 的官方逐筆認證。
+- 期刊資料均含官方期刊網站；索引來源、JIF、JCR 分區／名次、CiteScore 分區／名次、SJR 及來源獨立呈現。部分只有公開最佳分區，學科／名次留空；公開次級資料須正式投稿前覆查。
+- SCImago SJR 與 Scopus CiteScore 不可相互替代。沒有可靠數值的欄位留空。EJMSTE 不沿用 2012–2018 SSCI 歷史標示；尚未確認 WoS 不等於未收錄。
+- 新期刊使用 Crossref 自動更新，主要 ISSN 失敗時嘗試備用 ISSN（有提供時）。原有資料在查詢錯誤、空資料、或已經有至少 30 篇且資料量意外縮減超過 20% 時保留，須查看日誌確認。2025 指標不由 Crossref 更新。
+- 出版題目與研究方法分類僅作輔助探索，並非期刊錄取偏好或機率。未同步及資料不足時不顯示示意統計。
 
-1. 登入 GitHub，建立 Public Repository：`science-education-journal-explorer`，以 `main` 為預設分支（可先建立 README）。
-2. 打開 Repository → **Settings → Pages** → 在 **Build and deployment / Source** 選取 **GitHub Actions**。
-3. 將本 ZIP 解壓後的檔案**直接上傳至儲存庫根目錄**，注意 `.github/workflows/seje-deploy.yml` 必須一併上傳。提交至 `main` 後，Actions 會自動進行初次部署。網頁初次發布時文章資料可能仍為 `pending`。
-4. 打開 Repository → **Actions** → `SEJE · Sync metadata and publish Pages` → **Run workflow** → 選擇 `main` → **Run workflow**。此執行會向 Crossref 同步十年書目資料，將近三年論文清單與趨勢更新到網站，並從同一個 workflow 發布 Pages。
-5. 到 Repository → **Actions** 確認部署成功，再實際檢查首頁、至少三本期刊的文章頁、DOI 連結、手機版和深色模式；若任一期刊同步失敗，查看 Actions 日誌與 `data/update-log.json`。
-6. 通過測試後，才把以下入口加入既有學術網站的 Research Tools 頁面（另開分頁）：
-
-```html
-<a href="https://plwangpl.github.io/science-education-journal-explorer/"
-   target="_blank" rel="noopener noreferrer">Science Education Journal Explorer</a>
-```
-
-此方案不需要調整既有學術網站的 GitHub Pages 設定。
-
-## 為何不同於 v0.5 ZIP？
-
-- 原 v0.5 為「合併到既有網站」的資料夾型套件，這份 ZIP 已整理成**獨立儲存庫根目錄部署版**。
-- `scripts/update_articles.py`、`scripts/import_metrics.py` 已調整資料路徑至 `data/`。
-- 避免排程以 `GITHUB_TOKEN` 提交資料後，沒有觸發另一個 Pages 建置：**資料同步與發布在同一個 GitHub Actions workflow 內完成**。
-- 僅公開靜態網頁與公開中繼資料：`index.html`、`assets/`、`data/`；不將 Python 程式與 Actions 檔案複製到網站 artifact。
-- 首次按「Run workflow」後才會取得真實論文清單。普通訪客無須操作 Crossref 或建立資料庫。
-
-## 研究品質與已知限制
-
-- 初始期刊名單為 15 本，JCR 與 CiteScore / SJR 指標仍應逐筆檢查授權與來源；不會自動從訂閱型 JCR/Scopus 擷取。
-- 題名和 DOI 由 Crossref 提供；無法保證涵蓋出版社尚未登錄的文獻。
-- 研究方法及主題歸類屬實驗性規則，未以人工樣本驗證，不可當作正式推論結果；期刊收稿偏好不可由已刊登論文直接推算。
-- 同步時若某期刊失敗，會保留該期刊先前成功資料並標記失敗；需檢查日誌後重試。
-- GitHub Actions 若帳戶或組織政策禁止 `contents: write`，更新提交可能失敗；可在 Settings → Actions → General 調整權限（若可用）。
-- GitHub Pages 公開網址只有在 Pages 實際部署成功後才有效。
-
-## 本機測試
+## 檢查
 
 ```bash
+python scripts/validate_catalog.py
 python -m unittest discover -s tests -v
 node --check assets/app.js
 ```
 
-資料更新：`python scripts/update_articles.py`（需要對 Crossref 的網路存取）；單一期刊測試 `python scripts/update_articles.py --journal science-education`。
-
-README 及測試程式是開發用；網站訪客僅需 `index.html`、`assets/` 及 `data/`。
+本包未進行遠端 GitHub 部署、未在本環境對 35 本 Crossref 執行真實全量同步；需由 GitHub Actions 完成。前端檔案可本機開啟，但瀏覽器快取與 file:// 限制可能阻礙讀取 JSON；正式網站以 HTTPS 執行。

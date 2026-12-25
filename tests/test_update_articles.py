@@ -28,4 +28,22 @@ class PipelineTests(unittest.TestCase):
     def test_leap_year(self):
         import datetime as dt
         self.assertEqual(mod.subtract_years(dt.date(2024,2,29),10),dt.date(2014,2,28))
+    def test_fallback_on_error_and_empty(self):
+        from unittest.mock import patch
+        import datetime as dt
+        day=dt.date(2026,12,25)
+        j={'issn':'1234-5678','issns':['1234-5678','8765-4321']}
+        with patch.object(mod,'fetch_journal',side_effect=[RuntimeError('404'),([{'doi':'10.1/x'}],day,day)]) as fn:
+            records,_,_,issn=mod.fetch_with_fallback(j)
+            self.assertEqual(issn,'8765-4321')
+            self.assertEqual(len(records),1)
+            self.assertEqual(fn.call_count,2)
+    def test_fallback_refuses_severe_drop(self):
+        from unittest.mock import patch
+        import datetime as dt
+        day=dt.date(2026,12,25)
+        j={'issn':'1234-5678','issns':['1234-5678']}
+        with patch.object(mod,'fetch_journal',return_value=([{'doi':'10.1/x'}],day,day)):
+            with self.assertRaises(RuntimeError):
+                mod.fetch_with_fallback(j,previous_count=100)
 if __name__=='__main__': unittest.main()

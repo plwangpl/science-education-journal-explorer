@@ -117,7 +117,7 @@ def clean_record(obj: dict):
 
 
 def request_json(url: str, *, attempts: int = 4) -> dict:
-    headers = {"Accept": "application/json", "User-Agent": "ScienceEducationJournalExplorer/0.1 (academic research prototype; github.com)"}
+    headers = {"Accept": "application/json", "User-Agent": "ScienceEducationJournalExplorer/0.6 (academic research prototype; github.com)"}
     contact = os.environ.get("SEJE_CONTACT_EMAIL", "").strip()
     if contact:
         headers["User-Agent"] += f" mailto:{contact}"
@@ -168,11 +168,32 @@ def fetch_journal(issn: str, *, as_of: dt.date|None=None, max_pages: int=MAX_PAG
             if clean and start.isoformat() <= clean['date'] <= end.isoformat() and clean['doi'] not in seen:
                 seen.add(clean['doi'])
                 collected.append(clean)
-        if len(items) < ROWS or not message.get('next-cursor'):
+        if len(items) < ROWS:
             return sorted(collected,key=lambda a:(a['date'],a['doi']),reverse=True),start,end
+        if not message.get('next-cursor'):
+            raise RuntimeError(f'Crossref cursor missing after full page for {issn}; refusing incomplete data')
         cursor=message['next-cursor']
         time.sleep(.35)
     raise RuntimeError(f"Exceeded {max_pages} pages for {issn}; refusing incomplete 10-year data")
+
+
+def fetch_with_fallback(journal: dict, *, max_pages: int = MAX_PAGES, previous_count: int = 0):
+    """Crossref journal lookup accepts equivalent ISSNs. Only use a complete, nonempty response.
+    Never silently replace an existing journal dataset with a severely smaller response.
+    """
+    errors = []
+    for issn in dict.fromkeys([journal['issn'], *journal.get('issns', [])]):
+        try:
+            records, start, end = fetch_journal(issn, max_pages=max_pages)
+            if not records:
+                raise RuntimeError('Crossref returned no usable articles')
+            if previous_count >= 30 and len(records) < previous_count * 0.8:
+                raise RuntimeError(f'Unexpected drop from {previous_count} to {len(records)} records; retained prior data')
+            return records, start, end, issn
+        except Exception as exc:
+            errors.append(f'{issn}: {exc}')
+            print(f'  {issn} failed; trying alternate ISSN when available: {exc}', file=sys.stderr, flush=True)
+    raise RuntimeError('; '.join(errors))
 
 
 def atomic_json(filepath: Path, data: dict):
@@ -194,11 +215,16 @@ def main(argv=None) -> int:
     for journal in journals:
         print(f"Fetching: {journal['name']} / {journal['issn']}",flush=True)
         try:
-            records,start,end=fetch_journal(journal['issn'],max_pages=args.max_pages)
-            if not records: raise RuntimeError('Crossref returned no usable articles; old dataset retained')
-            article_data={'journal_id':journal['id'],'updated_at':run_at,'window_start':start.isoformat(),'window_end':end.isoformat(),'source':'Crossref REST API','status':'complete-10y','article_count':len(records),'articles':records}
-            atomic_json(SITE_DATA/'articles'/f"{journal['id']}.json",article_data)
-            successes.append({'journal_id':journal['id'],'count':len(records)})
+            target = SITE_DATA/'articles'/f"{journal['id']}.json"
+            previous_count=0
+            if target.exists():
+                previous=json.loads(target.read_text(encoding='utf-8'))
+                previous_count=len(previous.get('articles') or [])
+            records,start,end,used_issn=fetch_with_fallback(journal,max_pages=args.max_pages,previous_count=previous_count)
+            article_data={'journal_id':journal['id'],'updated_at':run_at,'window_start':start.isoformat(),'window_end':end.isoformat(),'source':'Crossref REST API','queried_issn':used_issn,'status':'complete-10y','article_count':len(records),'articles':records}
+            target.parent.mkdir(parents=True,exist_ok=True)
+            atomic_json(target,article_data)
+            successes.append({'journal_id':journal['id'],'count':len(records),'queried_issn':used_issn})
             print(f"  saved {len(records)} unique articles")
         except Exception as exc:
             failures.append({'journal_id':journal['id'],'error':str(exc)})

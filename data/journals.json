@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": "0.6",
   "reviewed_at": "2026-12-25",
   "journals": [
     {
@@ -14,7 +14,8 @@
       "scope_url": "https://onlinelibrary.wiley.com/page/journal/1098237x/homepage/productinformation.html",
       "scope_zh": "科學課程、教學、學習、政策與師資培育；亦涵蓋氣候變遷教育。",
       "indices": [
-        "SSCI"
+        "SSCI",
+        "Scopus"
       ],
       "indices_source": "https://onlinelibrary.wiley.com/page/journal/1098237x/homepage/productinformation.html",
       "metrics": {
@@ -22,12 +23,12 @@
         "jif_year": 2025,
         "jcr_quartile": "Q1",
         "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
-        "jcr_rank": null,
-        "citescore": null,
-        "citescore_year": null,
-        "scopus_quartile": null,
-        "scopus_category": null,
-        "scopus_percentile": null,
+        "jcr_rank": "75/760",
+        "citescore": 6.5,
+        "citescore_year": 2025,
+        "scopus_quartile": "Q1",
+        "scopus_category": "History and Philosophy of Science",
+        "scopus_percentile": "97%",
         "checked_on": "2026-12-25",
         "jif_source_url": "https://onlinelibrary.wiley.com/journal/1098237X",
         "jcr_source_url": "https://akaturk.com/journals/23626?lang=en",
@@ -40,11 +41,29 @@
         "sjr_rank": "12/233",
         "sjr_category": "History and Philosophy of Science",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=23626&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
-        "scopus_category_note": ""
+        "jcr_category_note": "",
+        "scopus_category_note": "",
+        "jcr_year": 2025,
+        "jcr_rank_source_url": "https://akaturk.com/journals/23626?lang=en",
+        "jcr_rank_source_type": "secondary",
+        "citescore_source_url": "https://journalrank.rcsi.science/ru/record-sources/indicators/19362/?order=Desc&page=1&pagesize=25&sort=TypeId",
+        "citescore_source_type": "secondary",
+        "scopus_rank": "8/254",
+        "scopus_rank_source_url": "https://journalcompass.com/en/journals/science-education-00368326.html",
+        "scopus_rank_source_type": "secondary"
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1098-237X",
+        "0036-8326"
+      ],
+      "issn_print": "0036-8326",
+      "issn_electronic": "1098-237X",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=23626&tip=sid",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "jrst",
@@ -58,7 +77,8 @@
       "scope_url": "https://onlinelibrary.wiley.com/page/journal/10982736/homepage/ProductInformation.html",
       "scope_zh": "科學教與學、科學教育政策，以及多元實證與理論研究。",
       "indices": [
-        "SSCI"
+        "SSCI",
+        "Scopus"
       ],
       "indices_source": "https://onlinelibrary.wiley.com/page/journal/10982736/homepage/ProductInformation.html",
       "metrics": {
@@ -67,10 +87,10 @@
         "jcr_quartile": "Q1",
         "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
         "jcr_rank": "50/760",
-        "citescore": null,
-        "citescore_year": null,
-        "scopus_quartile": null,
-        "scopus_category": null,
+        "citescore": 9.3,
+        "citescore_year": 2025,
+        "scopus_quartile": "Q1",
+        "scopus_category": "Education",
         "scopus_percentile": null,
         "checked_on": "2026-12-25",
         "jif_source_url": "https://onlinelibrary.wiley.com/journal/10982736",
@@ -84,13 +104,29 @@
         "sjr_rank": "54/1684",
         "sjr_category": "Education",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=23621&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
+        "jcr_category_note": "",
         "jcr_rank_source_url": "https://journalcompass.com/en/journals/journal-of-research-in-science-teaching-00224308.html",
         "jcr_rank_source_type": "secondary",
-        "scopus_category_note": ""
+        "scopus_category_note": "",
+        "jcr_year": 2025,
+        "citescore_source_url": "https://journalsearches.com/journal.php?title=journal+of+research+in+science+teaching",
+        "citescore_source_type": "secondary",
+        "scopus_rank": null,
+        "scopus_rank_source_url": "https://journalrank.rcsi.science/ru/record-sources/quartiles/13374/?order=Desc&page=1&pagesize=25&sort=Year",
+        "scopus_rank_source_type": "secondary"
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1098-2736",
+        "0022-4308"
+      ],
+      "issn_print": "0022-4308",
+      "issn_electronic": "1098-2736",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=23621&tip=sid",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "ijse",
@@ -104,7 +140,8 @@
       "scope_url": "https://www.tandfonline.com/journals/tsed20/about-this-journal",
       "scope_zh": "從幼兒至高等教育之科學教學與學習研究。",
       "indices": [
-        "SSCI"
+        "SSCI",
+        "Scopus"
       ],
       "indices_source": "https://www.tandfonline.com/journals/tsed20/about-this-journal",
       "metrics": {
@@ -112,7 +149,7 @@
         "jif_year": 2025,
         "jcr_quartile": "Q2",
         "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
-        "jcr_rank": null,
+        "jcr_rank": "191/760",
         "citescore": 5.3,
         "citescore_year": 2025,
         "scopus_quartile": "Q1",
@@ -120,11 +157,11 @@
         "scopus_percentile": null,
         "checked_on": "2026-12-25",
         "jif_source_url": "https://www.tandfonline.com/journals/tsed20/about-this-journal",
-        "jcr_source_url": "https://www.tandfonline.com/journals/tsed20/about-this-journal",
+        "jcr_source_url": "https://akaturk.com/journals/12694?lang=en",
         "citescore_source_url": "https://www.tandfonline.com/journals/tsed20/about-this-journal",
         "source_url": "https://www.tandfonline.com/journals/tsed20/about-this-journal",
         "jif_source_type": "publisher",
-        "jcr_source_type": "publisher",
+        "jcr_source_type": "secondary",
         "citescore_source_type": "publisher",
         "sjr_year": 2025,
         "sjr": 0.875,
@@ -132,11 +169,24 @@
         "sjr_rank": "298/1684",
         "sjr_category": "Education",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=12694&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
-        "scopus_category_note": "Publisher best category; exact CiteScore subject may require verification"
+        "jcr_category_note": "",
+        "scopus_category_note": "Publisher best quartile; subject category not verified",
+        "jcr_year": 2025,
+        "jcr_rank_source_url": "https://akaturk.com/journals/12694?lang=en",
+        "jcr_rank_source_type": "secondary"
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1464-5289",
+        "0950-0693"
+      ],
+      "issn_print": "0950-0693",
+      "issn_electronic": "1464-5289",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=12694&tip=sid",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "rise",
@@ -150,7 +200,8 @@
       "scope_url": "https://link.springer.com/journal/11165/aims-and-scope",
       "scope_zh": "國際科學教育研究與科學學習之理論、實證與實務議題。",
       "indices": [
-        "SSCI"
+        "SSCI",
+        "Scopus"
       ],
       "indices_source": "https://wos-journal.info/journalid/17861",
       "metrics": {
@@ -159,8 +210,8 @@
         "jcr_quartile": "Q1",
         "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
         "jcr_rank": "121/760",
-        "citescore": null,
-        "citescore_year": null,
+        "citescore": 7.2,
+        "citescore_year": 2025,
         "scopus_quartile": null,
         "scopus_category": null,
         "scopus_percentile": null,
@@ -176,20 +227,36 @@
         "sjr_rank": "166/1684",
         "sjr_category": "Education",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=97030&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
+        "jcr_category_note": "",
         "jcr_rank_source_url": "https://journalcompass.com/en/journals/research-in-science-education-0157244x.html",
         "jcr_rank_source_type": "secondary",
-        "scopus_category_note": ""
+        "scopus_category_note": "",
+        "jcr_year": 2025,
+        "citescore_source_url": "https://journalsearches.com/journal.php?title=research+in+science+education",
+        "citescore_source_type": "secondary",
+        "scopus_rank": null,
+        "scopus_rank_source_url": null,
+        "scopus_rank_source_type": "secondary"
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1573-1898",
+        "0157-244X"
+      ],
+      "issn_print": "0157-244X",
+      "issn_electronic": "1573-1898",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=97030&tip=sid",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "jset",
       "name": "Journal of Science Education and Technology",
       "abbr": "JSET",
       "category": "technology",
-      "category_zh": "數位與科技教育",
+      "category_zh": "數位學習與教育科技",
       "publisher": "Springer Nature",
       "issn": "1573-1839",
       "website": "https://link.springer.com/journal/10956",
@@ -197,7 +264,8 @@
       "scope_zh": "科學教育與科技的交會領域，包括數位媒介、學習環境與教學創新。",
       "indices": [
         "SCIE",
-        "SSCI"
+        "SSCI",
+        "Scopus"
       ],
       "indices_source": "https://mjl.clarivate.com/home?hide_exact_match_fl=true&issn=1059-0145",
       "metrics": {
@@ -206,30 +274,47 @@
         "jcr_quartile": "Q1",
         "jcr_category": "EDUCATION, SCIENTIFIC DISCIPLINES",
         "jcr_rank": "5/89",
-        "citescore": null,
-        "citescore_year": null,
-        "scopus_quartile": null,
-        "scopus_category": null,
-        "scopus_percentile": null,
+        "citescore": 10.9,
+        "citescore_year": 2025,
+        "scopus_quartile": "Q1",
+        "scopus_category": "Education",
+        "scopus_percentile": "96%",
         "checked_on": "2026-12-25",
         "jif_source_url": "https://www.lib.tku.edu.tw/Download.aspx?dir=Archive&file=A5-B8-35-45-D4-D2-D1-32-F6-E5-50-2F-93-C9-C2-3D.pdf&filename=JCR2026&sn=37",
         "jcr_source_url": "https://akaturk.com/journals/23646?lang=en",
         "source_url": "https://www.lib.tku.edu.tw/Download.aspx?dir=Archive&file=A5-B8-35-45-D4-D2-D1-32-F6-E5-50-2F-93-C9-C2-3D.pdf&filename=JCR2026&sn=37",
         "jif_source_type": "institutional_jcr_excerpt",
-        "jcr_source_type": "institutional_jcr_excerpt",
+        "jcr_source_type": "secondary",
         "sjr_year": 2025,
         "sjr": 1.74,
         "sjr_quartile": "Q1",
         "sjr_rank": "77/1684",
         "sjr_category": "Education",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=23646&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
+        "jcr_category_note": "",
         "jcr_rank_source_url": "https://akaturk.com/journals/23646?lang=en",
         "jcr_rank_source_type": "secondary",
-        "scopus_category_note": ""
+        "scopus_category_note": "",
+        "jcr_year": 2025,
+        "citescore_source_url": "https://journalindexes.com/journal-of-science-education-and-technology-10590145/",
+        "citescore_source_type": "secondary",
+        "scopus_rank": "57/1698",
+        "scopus_rank_source_url": "https://journalindexes.com/journal-of-science-education-and-technology-10590145/",
+        "scopus_rank_source_type": "secondary"
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1573-1839",
+        "1059-0145"
+      ],
+      "issn_print": "1059-0145",
+      "issn_electronic": "1573-1839",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=23646&tip=sid",
+      "tags": [
+        "technology",
+        "core"
+      ]
     },
     {
       "id": "ijsme",
@@ -243,7 +328,8 @@
       "scope_url": "https://link.springer.com/journal/10763/aims-and-scope",
       "scope_zh": "科學與數學教育研究，涵蓋教學、學習及師資教育。",
       "indices": [
-        "SSCI"
+        "SSCI",
+        "Scopus"
       ],
       "indices_source": "https://wos-journal.info/journalid/18932",
       "metrics": {
@@ -271,13 +357,25 @@
         "sjr_rank": "159/1684",
         "sjr_category": "Education",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=144837&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
+        "jcr_category_note": "",
         "jcr_rank_source_url": "https://www.ablesci.com/journal/detail?id=r7lXRp",
         "jcr_rank_source_type": "secondary",
-        "scopus_category_note": ""
+        "scopus_category_note": "",
+        "jcr_year": 2025
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1573-1774",
+        "1571-0068"
+      ],
+      "issn_print": "1571-0068",
+      "issn_electronic": "1573-1774",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=144837&tip=sid",
+      "tags": [
+        "stem",
+        "core"
+      ]
     },
     {
       "id": "ijstem",
@@ -292,7 +390,8 @@
       "scope_zh": "跨科學、科技、工程與數學領域之 STEM 教育研究。",
       "indices": [
         "SSCI",
-        "SCIE"
+        "SCIE",
+        "Scopus"
       ],
       "indices_source": "https://link.springer.com/article/10.1186/s40594-026-00654-7",
       "metrics": {
@@ -320,20 +419,30 @@
         "sjr_rank": "10/1684",
         "sjr_category": "Education",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=21100873488&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
+        "jcr_category_note": "",
         "jcr_rank_source_url": "https://scienmag.com/stem-education-research-goes-global-as-journals-impact-and-reach-hit-record-highs/",
         "jcr_rank_source_type": "publisher_editorial_summary",
-        "scopus_category_note": ""
+        "scopus_category_note": "",
+        "jcr_year": 2025
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "2196-7822"
+      ],
+      "issn_print": null,
+      "issn_electronic": "2196-7822",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=21100873488&tip=sid",
+      "tags": [
+        "stem"
+      ]
     },
     {
       "id": "sse",
       "name": "Studies in Science Education",
       "abbr": "SSE",
-      "category": "review",
-      "category_zh": "科教文獻回顧",
+      "category": "core",
+      "category_zh": "核心科學教育",
       "publisher": "Taylor & Francis",
       "issn": "1940-8412",
       "website": "https://www.tandfonline.com/journals/rsse20",
@@ -341,7 +450,8 @@
       "scope_zh": "以批判性與系統性文獻回顧為主要文章類型。",
       "indices": [
         "SSCI",
-        "SCIE"
+        "SCIE",
+        "Scopus"
       ],
       "indices_source": "https://www.sci365.cn/journals/studies-in-science-education-03057267/",
       "metrics": {
@@ -361,7 +471,7 @@
         "citescore_source_url": "https://www.tandfonline.com/journals/rsse20/about-this-journal",
         "source_url": "https://www.tandfonline.com/journals/rsse20/about-this-journal",
         "jif_source_type": "publisher",
-        "jcr_source_type": "publisher",
+        "jcr_source_type": "secondary",
         "citescore_source_type": "publisher",
         "sjr_year": 2025,
         "sjr": 3.3,
@@ -369,13 +479,24 @@
         "sjr_rank": "11/1684",
         "sjr_category": "Education",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=19700201158&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
+        "jcr_category_note": "",
         "jcr_rank_source_url": "https://www.sci365.cn/journals/studies-in-science-education-03057267/",
         "jcr_rank_source_type": "secondary",
-        "scopus_category_note": "Publisher best category; exact CiteScore subject may require verification"
+        "scopus_category_note": "Publisher best quartile; subject category not verified",
+        "jcr_year": 2025
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1940-8412",
+        "0305-7267"
+      ],
+      "issn_print": "0305-7267",
+      "issn_electronic": "1940-8412",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=19700201158&tip=sid",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "rste",
@@ -389,7 +510,8 @@
       "scope_url": "https://www.tandfonline.com/action/journalInformation?journalCode=crst20&show=aimsScope",
       "scope_zh": "正式及非正式場域的科學與科技教育研究。",
       "indices": [
-        "SSCI"
+        "SSCI",
+        "Scopus"
       ],
       "indices_source": "https://www.tandfonline.com/action/journalInformation?journalCode=crst20&show=aimsScope",
       "metrics": {
@@ -397,7 +519,7 @@
         "jif_year": 2025,
         "jcr_quartile": "Q2",
         "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
-        "jcr_rank": null,
+        "jcr_rank": "255/760",
         "citescore": 6.8,
         "citescore_year": 2025,
         "scopus_quartile": "Q1",
@@ -405,11 +527,11 @@
         "scopus_percentile": null,
         "checked_on": "2026-12-25",
         "jif_source_url": "https://www.tandfonline.com/journals/crst20/about-this-journal",
-        "jcr_source_url": "https://www.tandfonline.com/journals/crst20/about-this-journal",
+        "jcr_source_url": "https://www.ablesci.com/journal/detail?id=p3x9V5",
         "citescore_source_url": "https://www.tandfonline.com/journals/crst20/about-this-journal",
         "source_url": "https://www.tandfonline.com/journals/crst20/about-this-journal",
         "jif_source_type": "publisher",
-        "jcr_source_type": "publisher",
+        "jcr_source_type": "secondary",
         "citescore_source_type": "publisher",
         "sjr_year": 2025,
         "sjr": 0.971,
@@ -417,11 +539,25 @@
         "sjr_rank": "23/233",
         "sjr_category": "Multidisciplinary",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=19700200807&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
-        "scopus_category_note": "Publisher best category; exact CiteScore subject may require verification"
+        "jcr_category_note": "",
+        "scopus_category_note": "Publisher best quartile; subject category not verified",
+        "jcr_year": 2025,
+        "jcr_rank_source_url": "https://www.ablesci.com/journal/detail?id=p3x9V5",
+        "jcr_rank_source_type": "secondary"
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1470-1138",
+        "0263-5143"
+      ],
+      "issn_print": "0263-5143",
+      "issn_electronic": "1470-1138",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=19700200807&tip=sid",
+      "tags": [
+        "core",
+        "stem"
+      ]
     },
     {
       "id": "csse",
@@ -436,7 +572,8 @@
       "scope_zh": "科學教育的文化、社會、批判與詮釋研究。",
       "indices": [
         "SSCI",
-        "AHCI"
+        "AHCI",
+        "Scopus"
       ],
       "indices_source": "https://mjl.clarivate.com/search-results?issn=1871-1502",
       "metrics": {
@@ -444,15 +581,15 @@
         "jif_year": 2025,
         "jcr_quartile": "Q2",
         "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
-        "jcr_rank": null,
-        "citescore": null,
-        "citescore_year": null,
+        "jcr_rank": "268/760",
+        "citescore": 4.0,
+        "citescore_year": 2025,
         "scopus_quartile": null,
         "scopus_category": null,
         "scopus_percentile": null,
         "checked_on": "2026-12-25",
         "jif_source_url": "https://blog.deepdyve.com/journals/cultural-studies-of-science-education/",
-        "jcr_source_url": "https://www.peeref.com/en/journals/13321/cultural-studies-of-science-education",
+        "jcr_source_url": "https://www.fabiao.com/sci/18711502.html",
         "source_url": "https://blog.deepdyve.com/journals/cultural-studies-of-science-education/",
         "jif_source_type": "secondary",
         "jcr_source_type": "secondary",
@@ -462,32 +599,51 @@
         "sjr_rank": "49/1459",
         "sjr_category": "Cultural Studies",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=4700152624&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
-        "scopus_category_note": ""
+        "jcr_category_note": "",
+        "scopus_category_note": "",
+        "jcr_year": 2025,
+        "citescore_source_url": "https://journalrank.rcsi.science/ru/record-sources/indicators/4911/?order=Desc&page=1&pagesize=50&sort=Year",
+        "citescore_source_type": "secondary",
+        "scopus_rank": null,
+        "scopus_rank_source_url": null,
+        "scopus_rank_source_type": "secondary",
+        "jcr_rank_source_url": "https://www.fabiao.com/sci/18711502.html",
+        "jcr_rank_source_type": "secondary"
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1871-1510",
+        "1871-1502"
+      ],
+      "issn_print": "1871-1502",
+      "issn_electronic": "1871-1510",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=4700152624&tip=sid",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "ijseb",
       "name": "International Journal of Science Education, Part B",
       "abbr": "IJSE Part B",
       "category": "informal",
-      "category_zh": "科學傳播與非正式學習",
+      "category_zh": "非正式科學教育",
       "publisher": "Taylor & Francis",
       "issn": "2154-8463",
       "website": "https://www.tandfonline.com/journals/rsed20",
       "scope_url": "https://www.tandfonline.com/journals/rsed20/about-this-journal",
       "scope_zh": "科學傳播、科學與公眾參與、非正式學習與社會溝通。",
       "indices": [
-        "ESCI"
+        "ESCI",
+        "Scopus"
       ],
       "indices_source": "https://mjl.clarivate.com/search-results?issn=2154-8455",
       "metrics": {
         "jif": 1.7,
         "jif_year": 2025,
         "jcr_quartile": "Q2",
-        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_category": null,
         "jcr_rank": null,
         "citescore": 3.4,
         "citescore_year": 2025,
@@ -508,11 +664,22 @@
         "sjr_rank": null,
         "sjr_category": null,
         "sjr_source_url": "https://www.tandfonline.com/journals/rsed20/about-this-journal",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
-        "scopus_category_note": "Publisher best category; exact CiteScore subject may require verification"
+        "jcr_category_note": "Publisher best quartile; exact subject category unverified",
+        "scopus_category_note": "Publisher best quartile; subject category not verified",
+        "jcr_year": 2025
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "2154-8463",
+        "2154-8455"
+      ],
+      "issn_print": "2154-8455",
+      "issn_electronic": "2154-8463",
+      "scopus_index_source": "https://www.tandfonline.com/journals/rsed20/about-this-journal",
+      "tags": [
+        "informal"
+      ]
     },
     {
       "id": "eer",
@@ -526,14 +693,15 @@
       "scope_url": "https://www.tandfonline.com/journals/ceer20/about-this-journal",
       "scope_zh": "環境與永續教育的實證、理論、批判及跨領域研究。",
       "indices": [
-        "SSCI"
+        "SSCI",
+        "Scopus"
       ],
       "indices_source": "https://www.tandfonline.com/EER",
       "metrics": {
         "jif": 3.7,
         "jif_year": 2025,
         "jcr_quartile": "Q1",
-        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_category": null,
         "jcr_rank": null,
         "citescore": 7.1,
         "citescore_year": 2025,
@@ -554,11 +722,22 @@
         "sjr_rank": "158/1684",
         "sjr_category": "Education",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=20970&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
-        "scopus_category_note": "Publisher best category; exact CiteScore subject may require verification"
+        "jcr_category_note": "Publisher best quartile; exact subject category unverified",
+        "scopus_category_note": "Publisher best quartile; subject category not verified",
+        "jcr_year": 2025
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1469-5871",
+        "1350-4622"
+      ],
+      "issn_print": "1350-4622",
+      "issn_electronic": "1469-5871",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=20970&tip=sid",
+      "tags": [
+        "environment"
+      ]
     },
     {
       "id": "jee",
@@ -572,20 +751,21 @@
       "scope_url": "https://www.tandfonline.com/action/journalInformation?journalCode=vjee20",
       "scope_zh": "環境與永續教育之理論、實證研究和教育實務。",
       "indices": [
-        "SSCI"
+        "SSCI",
+        "Scopus"
       ],
       "indices_source": "https://scholarscolab.com/journal/the-journal-of-environmental-education/",
       "metrics": {
         "jif": 3.1,
         "jif_year": 2025,
         "jcr_quartile": "Q1",
-        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_category": null,
         "jcr_rank": null,
         "citescore": 5.0,
         "citescore_year": 2025,
         "scopus_quartile": "Q1",
-        "scopus_category": null,
-        "scopus_percentile": null,
+        "scopus_category": "Education",
+        "scopus_percentile": "80%",
         "checked_on": "2026-12-25",
         "jif_source_url": "https://www.tandfonline.com/journals/vjee20/about-this-journal",
         "jcr_source_url": "https://www.tandfonline.com/journals/vjee20/about-this-journal",
@@ -600,18 +780,32 @@
         "sjr_rank": "336/1684",
         "sjr_category": "Education",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=23354&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
-        "scopus_category_note": "Publisher best category; exact CiteScore subject may require verification"
+        "jcr_category_note": "Publisher best quartile; exact subject category unverified",
+        "scopus_category_note": "",
+        "jcr_year": 2025,
+        "scopus_rank": "337/1698",
+        "scopus_rank_source_url": "https://journalindexes.com/?id=26920",
+        "scopus_rank_source_type": "secondary"
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1940-1892",
+        "0095-8964"
+      ],
+      "issn_print": "0095-8964",
+      "issn_electronic": "1940-1892",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=23354&tip=sid",
+      "tags": [
+        "environment"
+      ]
     },
     {
       "id": "cae",
       "name": "Computers & Education",
       "abbr": "C&E",
       "category": "technology",
-      "category_zh": "數位與科技教育",
+      "category_zh": "數位學習與教育科技",
       "publisher": "Elsevier",
       "issn": "0360-1315",
       "website": "https://www.sciencedirect.com/journal/computers-and-education",
@@ -619,7 +813,8 @@
       "scope_zh": "數位科技如何影響教育與學習，強調可貢獻理論與實務的研究。",
       "indices": [
         "SSCI",
-        "SCIE"
+        "SCIE",
+        "Scopus"
       ],
       "indices_source": "https://wos-journal.info/journalid/15150",
       "metrics": {
@@ -642,32 +837,44 @@
         "citescore_source_url": "https://www.sciencedirect.com/journal/computers-and-education/",
         "citescore_source_type": "publisher",
         "sjr_year": 2025,
-        "sjr": null,
+        "sjr": 4.434,
         "sjr_quartile": "Q1",
         "sjr_rank": "5/1684",
         "sjr_category": "Education",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=17645&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
+        "jcr_category_note": "",
         "jcr_rank_source_url": "https://dizin.docent.com.tr/tr/dergiler/03601315",
         "jcr_rank_source_type": "secondary",
-        "scopus_category_note": ""
+        "scopus_category_note": "",
+        "jcr_year": 2025
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "0360-1315",
+        "1873-782X"
+      ],
+      "issn_print": "0360-1315",
+      "issn_electronic": "1873-782X",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=17645&tip=sid",
+      "tags": [
+        "technology"
+      ]
     },
     {
       "id": "jste",
       "name": "Journal of Science Teacher Education",
       "abbr": "JSTE",
       "category": "teacher",
-      "category_zh": "科學師資教育",
+      "category_zh": "科學教師教育",
       "publisher": "Taylor & Francis",
       "issn": "1573-1847",
       "website": "https://www.tandfonline.com/journals/uste20",
       "scope_url": "https://www.tandfonline.com/action/journalInformation?journalCode=uste20",
       "scope_zh": "科學教師職前培育、專業發展、教學與教師支持研究。",
       "indices": [
-        "ESCI"
+        "ESCI",
+        "Scopus"
       ],
       "indices_source": "https://mjl.clarivate.com/cgi-bin/jrnlst/jlresults.cgi?ISSN=1046-560X&PC=MASTER",
       "metrics": {
@@ -675,19 +882,19 @@
         "jif_year": 2025,
         "jcr_quartile": "Q2",
         "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
-        "jcr_rank": null,
+        "jcr_rank": "310/760",
         "citescore": 4.2,
         "citescore_year": 2025,
         "scopus_quartile": "Q1",
-        "scopus_category": null,
-        "scopus_percentile": null,
+        "scopus_category": "Education",
+        "scopus_percentile": "75%",
         "checked_on": "2026-12-25",
         "jif_source_url": "https://www.tandfonline.com/action/journalInformation?journalCode=uste20",
-        "jcr_source_url": "https://www.tandfonline.com/action/journalInformation?journalCode=uste20",
-        "citescore_source_url": "https://www.tandfonline.com/action/journalInformation?journalCode=uste20",
+        "jcr_source_url": "https://www.sci365.cn/journals/journal-of-science-teacher-education-1046560X/",
+        "citescore_source_url": "https://www.tandfonline.com/journals/uste20/about-this-journal",
         "source_url": "https://www.tandfonline.com/action/journalInformation?journalCode=uste20",
         "jif_source_type": "publisher",
-        "jcr_source_type": "publisher",
+        "jcr_source_type": "secondary",
         "citescore_source_type": "publisher",
         "sjr_year": 2025,
         "sjr": 0.888,
@@ -695,11 +902,1213 @@
         "sjr_rank": "287/1684",
         "sjr_category": "Education",
         "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=144732&tip=sid",
-        "jcr_category_note": "指定學科之分區（個別期刊在其他 JCR 學科的分區可能不同）",
-        "scopus_category_note": "Publisher best category; exact CiteScore subject may require verification"
+        "jcr_category_note": "",
+        "scopus_category_note": "",
+        "jcr_year": 2025,
+        "scopus_rank": "413/1698",
+        "scopus_rank_source_url": "https://journalindexes.com/journal-of-science-teacher-education-1046560X/",
+        "scopus_rank_source_type": "secondary",
+        "jcr_rank_source_url": "https://www.sci365.cn/journals/journal-of-science-teacher-education-1046560X/",
+        "jcr_rank_source_type": "secondary"
       },
-      "metrics_status": "2025 publicly sourced; consult publisher and official JCR/Scopus for final submission",
-      "review_date": "2026-12-25"
+      "metrics_status": "Prior v0.5.1 public-source fields retained; v0.6 supplemented where evidence available. Verify JCR/Scopus before submission.",
+      "review_date": "2026-12-25",
+      "issns": [
+        "1573-1847",
+        "1046-560X"
+      ],
+      "issn_print": "1046-560X",
+      "issn_electronic": "1573-1847",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=144732&tip=sid",
+      "tags": [
+        "teacher",
+        "core"
+      ]
+    },
+    {
+      "id": "science-and-education",
+      "name": "Science & Education",
+      "abbr": "Sci & Educ",
+      "category": "core",
+      "category_zh": "核心科學教育",
+      "publisher": "Springer Nature",
+      "issn": "1573-1901",
+      "issns": [
+        "1573-1901",
+        "0926-7220"
+      ],
+      "issn_print": "0926-7220",
+      "issn_electronic": "1573-1901",
+      "website": "https://link.springer.com/journal/11191",
+      "scope_url": "https://link.springer.com/journal/11191",
+      "scope_zh": "科學史、科學哲學、科學社會學與科學教學研究。",
+      "indices": [
+        "SSCI",
+        "SCIE",
+        "AHCI",
+        "Scopus"
+      ],
+      "indices_source": "https://www.wos-journal.info/journalid/16525",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=144970&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 1.162,
+        "sjr_quartile": "Q1",
+        "sjr_rank": "177/1684",
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=144970&tip=sid",
+        "jif": 2.5,
+        "jif_year": 2025,
+        "jif_source_url": "https://dizin.docent.com.tr/tr/dergiler/09267220",
+        "jif_source_type": "secondary",
+        "jcr_quartile": "Q1",
+        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_rank": "181/760",
+        "jcr_year": 2025,
+        "jcr_source_url": "https://journalcompass.com/en/journals/science-education-09267220.html",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": "https://journalcompass.com/en/journals/science-education-09267220.html",
+        "jcr_rank_source_type": "secondary",
+        "citescore": 6.3,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://fis.tu-dresden.de/portal/en/journals/science--education--contributions-from-history-philosophy-and-sociology-of-science-and-mathematics%28273e6a83-e435-433a-97e2-bc0893e8932a%29.html",
+        "citescore_source_type": "secondary",
+        "scopus_quartile": "Q1",
+        "scopus_category": "Education",
+        "scopus_rank": "219/1698",
+        "scopus_percentile": "87%",
+        "scopus_rank_source_url": "https://www.letpub.com/journal-selector/journal/7394",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": "",
+        "jcr_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "core"
+      ]
+    },
+    {
+      "id": "jbse",
+      "name": "Journal of Baltic Science Education",
+      "abbr": "JBSE",
+      "category": "core",
+      "category_zh": "核心科學教育",
+      "publisher": "Scientia Socialis",
+      "issn": "2538-7138",
+      "issns": [
+        "2538-7138",
+        "1648-3898"
+      ],
+      "issn_print": "1648-3898",
+      "issn_electronic": "2538-7138",
+      "website": "https://scientiasocialis.lt/jbse/",
+      "scope_url": "https://scientiasocialis.lt/jbse/",
+      "scope_zh": "自然科學教育、教學與學習的理論、實證及方法研究。",
+      "indices": [
+        "SSCI",
+        "Scopus"
+      ],
+      "indices_source": "https://scientiasocialis.lt/jbse/?q=node%2F12",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=19700182688&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.432,
+        "sjr_quartile": "Q2",
+        "sjr_rank": "734/1684",
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=19700182688&tip=sid",
+        "jif": 1.4,
+        "jif_year": 2025,
+        "jif_source_url": "https://scientiasocialis.wordpress.com/",
+        "jif_source_type": "publisher",
+        "jcr_quartile": "Q2",
+        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_rank": "380/760",
+        "jcr_year": 2025,
+        "jcr_source_url": "https://journalcompass.com/journals/journal-of-baltic-science-education-16483898.html",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": "https://journalcompass.com/journals/journal-of-baltic-science-education-16483898.html",
+        "jcr_rank_source_type": "secondary",
+        "citescore": 2.5,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://journalindexes.com/journal-of-baltic-science-education-16483898/",
+        "citescore_source_type": "secondary",
+        "scopus_quartile": "Q2",
+        "scopus_category": "Education",
+        "scopus_rank": "749/1698",
+        "scopus_percentile": "55%",
+        "scopus_rank_source_url": "https://journalindexes.com/journal-of-baltic-science-education-16483898/",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": "",
+        "jcr_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "core"
+      ]
+    },
+    {
+      "id": "apse",
+      "name": "Asia-Pacific Science Education",
+      "abbr": "APSE",
+      "category": "core",
+      "category_zh": "核心科學教育",
+      "publisher": "Brill",
+      "issn": "2364-1177",
+      "issns": [
+        "2364-1177"
+      ],
+      "issn_print": null,
+      "issn_electronic": "2364-1177",
+      "website": "https://brill.com/apse",
+      "scope_url": "https://brill.com/fileasset/downloads_products/Author_Instructions/APSE.pdf",
+      "scope_zh": "亞太地區科學教學、學習與師生相關研究。",
+      "indices": [
+        "ESCI",
+        "Scopus"
+      ],
+      "indices_source": "https://www.wos-journal.info/journalid/23107",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=21101066040&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.443,
+        "sjr_quartile": "Q2",
+        "sjr_rank": "716/1684",
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=21101066040&tip=sid",
+        "jif": 1.6,
+        "jif_year": 2025,
+        "jif_source_url": "https://journalsearches.com/journal.php?title=asia-pacific+science+education",
+        "jif_source_type": "secondary",
+        "citescore": 2.0,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://journalsearches.com/journal.php?title=asia-pacific+science+education",
+        "citescore_source_type": "secondary",
+        "scopus_quartile": "Q3",
+        "scopus_category": "Education",
+        "scopus_rank": "888/1698",
+        "scopus_percentile": "47%",
+        "scopus_rank_source_url": "https://journalcompass.com/en/journals/asia-pacific-science-education-23641177.html",
+        "scopus_rank_source_type": "secondary",
+        "jcr_year": null,
+        "scopus_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "core"
+      ]
+    },
+    {
+      "id": "diser",
+      "name": "Disciplinary and Interdisciplinary Science Education Research",
+      "abbr": "DISER",
+      "category": "core",
+      "category_zh": "核心科學教育",
+      "publisher": "Springer Nature",
+      "issn": "2662-2300",
+      "issns": [
+        "2662-2300"
+      ],
+      "issn_print": null,
+      "issn_electronic": "2662-2300",
+      "website": "https://link.springer.com/journal/43031",
+      "scope_url": "https://link.springer.com/journal/43031",
+      "scope_zh": "學科與跨學科科學教育、科學學習及教育理論研究。",
+      "indices": [
+        "Scopus"
+      ],
+      "indices_source": "https://www.scimagojr.com/journalsearch.php?q=21101228048&tip=sid",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=21101228048&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.76,
+        "sjr_quartile": "Q1",
+        "sjr_rank": "153/959",
+        "sjr_category": "Social Sciences (miscellaneous)",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=21101228048&tip=sid",
+        "citescore": 6.2,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://journalindexes.com/disciplinary-and-interdisciplinary-science-education-research-26622300/",
+        "citescore_source_type": "secondary",
+        "scopus_quartile": "Q1",
+        "scopus_category": "Education",
+        "scopus_rank": "230/1698",
+        "scopus_percentile": "86%",
+        "scopus_rank_source_url": "https://journalindexes.com/disciplinary-and-interdisciplinary-science-education-research-26622300/",
+        "scopus_rank_source_type": "secondary",
+        "jcr_year": null,
+        "jif_year": null,
+        "scopus_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "WoS index not confirmed; this is not proof of non-indexing.",
+      "tags": [
+        "core",
+        "stem"
+      ]
+    },
+    {
+      "id": "sei",
+      "name": "Science Education International",
+      "abbr": "SEI",
+      "category": "core",
+      "category_zh": "核心科學教育",
+      "publisher": "ICASE",
+      "issn": "2077-2327",
+      "issns": [
+        "2077-2327"
+      ],
+      "issn_print": null,
+      "issn_electronic": "2077-2327",
+      "website": "https://icaseonline.net/journal/index.php/sei",
+      "scope_url": "https://icaseonline.net/journal/index.php/sei/about",
+      "scope_zh": "各教育階段的科學教與學、研究及教學實務。",
+      "indices": [
+        "Scopus"
+      ],
+      "indices_source": "https://www.scimagojr.com/journalsearch.php?q=21101128450&tip=sid",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=21101128450&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.33,
+        "sjr_quartile": "Q3",
+        "sjr_rank": null,
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=21101128450&tip=sid",
+        "citescore": 1.8,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://journalsearches.com/journal.php?title=science+education+international",
+        "citescore_source_type": "secondary",
+        "scopus_quartile": "Q3",
+        "scopus_category": "Education",
+        "scopus_rank": "945/1698",
+        "scopus_percentile": "44%",
+        "scopus_rank_source_url": "https://journalindexes.com/science-education-international-1450104X/",
+        "scopus_rank_source_type": "secondary",
+        "jcr_year": null,
+        "jif_year": null,
+        "sjr_quartile_source_url": "https://whichjournals.com/journal/2077-2327/"
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "WoS index not confirmed; this is not proof of non-indexing.",
+      "tags": [
+        "core"
+      ]
+    },
+    {
+      "id": "cerp",
+      "name": "Chemistry Education Research and Practice",
+      "abbr": "CERP",
+      "category": "discipline",
+      "category_zh": "學科科學教育",
+      "publisher": "Royal Society of Chemistry",
+      "issn": "1756-1108",
+      "issns": [
+        "1756-1108"
+      ],
+      "issn_print": null,
+      "issn_electronic": "1756-1108",
+      "website": "https://www.rsc.org/publishing/journals/chemistry-education-research-and-practice",
+      "scope_url": "https://www.rsc.org/publishing/journals/chemistry-education-research-and-practice",
+      "scope_zh": "各教育階段化學教學、化學學習與具證據基礎的教學創新。",
+      "indices": [
+        "SCIE",
+        "SSCI",
+        "Scopus"
+      ],
+      "indices_source": "https://akaturk.com/journals/145757?lang=en",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=145757&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.661,
+        "sjr_quartile": "Q2",
+        "sjr_rank": "438/1684",
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=145757&tip=sid",
+        "jif": 2.6,
+        "jif_year": 2025,
+        "jif_source_url": "https://www.rsc.org/publishing/journals/chemistry-education-research-and-practice",
+        "jif_source_type": "publisher",
+        "jcr_quartile": "Q1",
+        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_rank": "168/760",
+        "jcr_year": 2025,
+        "jcr_source_url": "https://akaturk.com/journals/145757?lang=en",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": "https://akaturk.com/journals/145757?lang=en",
+        "jcr_rank_source_type": "secondary",
+        "citescore": 4.5,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://journalindexes.com/chemistry-education-research-and-practice-11094028/",
+        "citescore_source_type": "secondary",
+        "scopus_quartile": "Q1",
+        "scopus_category": "Education",
+        "scopus_rank": "369/1698",
+        "scopus_percentile": "78%",
+        "scopus_rank_source_url": "https://journalindexes.com/chemistry-education-research-and-practice-11094028/",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": "",
+        "jcr_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "discipline",
+        "core"
+      ]
+    },
+    {
+      "id": "jce",
+      "name": "Journal of Chemical Education",
+      "abbr": "JCE",
+      "category": "discipline",
+      "category_zh": "學科科學教育",
+      "publisher": "American Chemical Society",
+      "issn": "1938-1328",
+      "issns": [
+        "1938-1328",
+        "0021-9584"
+      ],
+      "issn_print": "0021-9584",
+      "issn_electronic": "1938-1328",
+      "website": "https://pubs.acs.org/journal/jceda8",
+      "scope_url": "https://pubs.acs.org/jceda8/pages/info-for-authors",
+      "scope_zh": "化學教育研究、實驗教學、課程與教學法。",
+      "indices": [
+        "SCIE",
+        "Scopus"
+      ],
+      "indices_source": "https://akaturk.com/journals/24169?lang=en",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=24169&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.626,
+        "sjr_quartile": "Q2",
+        "sjr_rank": "467/1684",
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=24169&tip=sid",
+        "jif": 3.0,
+        "jif_year": 2025,
+        "jif_source_url": "https://akaturk.com/journals/24169?lang=en",
+        "jif_source_type": "secondary",
+        "jcr_quartile": "Q1",
+        "jcr_category": "EDUCATION, SCIENTIFIC DISCIPLINES",
+        "jcr_rank": "21/89",
+        "jcr_year": 2025,
+        "jcr_source_url": "https://akaturk.com/journals/24169?lang=en",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": "https://akaturk.com/journals/24169?lang=en",
+        "jcr_rank_source_type": "secondary",
+        "citescore": 5.0,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://pubs.acs.org/jceda8/pages/about",
+        "citescore_source_type": "publisher",
+        "scopus_quartile": "Q1",
+        "scopus_category": "Education",
+        "scopus_rank": "334/1698",
+        "scopus_percentile": "80%",
+        "scopus_rank_source_url": "https://journalcompass.com/en/journals/journal-of-chemical-education-00219584.html",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": "",
+        "jcr_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "discipline",
+        "core"
+      ]
+    },
+    {
+      "id": "prper",
+      "name": "Physical Review Physics Education Research",
+      "abbr": "PRPER",
+      "category": "discipline",
+      "category_zh": "學科科學教育",
+      "publisher": "American Physical Society",
+      "issn": "2469-9896",
+      "issns": [
+        "2469-9896"
+      ],
+      "issn_print": null,
+      "issn_electronic": "2469-9896",
+      "website": "https://journals.aps.org/prper/",
+      "scope_url": "https://journals.aps.org/prper/about",
+      "scope_zh": "物理與天文教育的理論、實證研究及評量方法。",
+      "indices": [
+        "SCIE",
+        "SSCI",
+        "Scopus"
+      ],
+      "indices_source": "https://journalindexes.com/physical-review-physics-education-research-24699896/",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=21100813704&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 1.586,
+        "sjr_quartile": "Q1",
+        "sjr_rank": "93/1684",
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=21100813704&tip=sid",
+        "jif": 3.5,
+        "jif_year": 2025,
+        "jif_source_url": "https://akaturk.com/journals/21100813704?lang=en",
+        "jif_source_type": "secondary",
+        "jcr_quartile": "Q1",
+        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_rank": "97/760",
+        "jcr_year": 2025,
+        "jcr_source_url": "https://journalcompass.com/en/journals/physical-review-physics-education-research-24699896.html",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": "https://journalcompass.com/en/journals/physical-review-physics-education-research-24699896.html",
+        "jcr_rank_source_type": "secondary",
+        "citescore": 6.8,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://journalindexes.com/physical-review-physics-education-research-24699896/",
+        "citescore_source_type": "secondary",
+        "scopus_quartile": "Q1",
+        "scopus_category": "Education",
+        "scopus_rank": "178/1698",
+        "scopus_percentile": "89%",
+        "scopus_rank_source_url": "https://journalcompass.com/en/journals/physical-review-physics-education-research-24699896.html",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": "",
+        "jcr_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "discipline",
+        "core"
+      ]
+    },
+    {
+      "id": "physics-education",
+      "name": "Physics Education",
+      "abbr": "Phys. Educ.",
+      "category": "discipline",
+      "category_zh": "學科科學教育",
+      "publisher": "IOP Publishing",
+      "issn": "1361-6552",
+      "issns": [
+        "1361-6552",
+        "0031-9120"
+      ],
+      "issn_print": "0031-9120",
+      "issn_electronic": "1361-6552",
+      "website": "https://iopscience.iop.org/journal/0031-9120",
+      "scope_url": "https://iopscience.iop.org/journal/0031-9120",
+      "scope_zh": "中學至大學入門物理教學、實驗活動與教師專業支持。",
+      "indices": [
+        "Scopus"
+      ],
+      "indices_source": "https://www.scimagojr.com/journalsearch.php?q=144982&tip=sid",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=144982&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.491,
+        "sjr_quartile": "Q2",
+        "sjr_rank": "117/328",
+        "sjr_category": "Physics and Astronomy (miscellaneous)",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=144982&tip=sid",
+        "citescore": 1.5,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://iopscience.iop.org/journal/0031-9120",
+        "citescore_source_type": "publisher",
+        "scopus_quartile": "Q3",
+        "scopus_category": "Education",
+        "scopus_rank": "1032/1698",
+        "scopus_percentile": "39%",
+        "scopus_rank_source_url": "https://journalindexes.com/physics-education-00319120/",
+        "scopus_rank_source_type": "secondary",
+        "jcr_year": null,
+        "jif_year": null,
+        "scopus_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "WoS index not confirmed; this is not proof of non-indexing.",
+      "tags": [
+        "discipline",
+        "core"
+      ]
+    },
+    {
+      "id": "cbe-lse",
+      "name": "CBE–Life Sciences Education",
+      "abbr": "CBE-LSE",
+      "category": "discipline",
+      "category_zh": "學科科學教育",
+      "publisher": "American Society for Cell Biology",
+      "issn": "1931-7913",
+      "issns": [
+        "1931-7913"
+      ],
+      "issn_print": null,
+      "issn_electronic": "1931-7913",
+      "website": "https://www.lifescied.org/",
+      "scope_url": "https://www.ascb.org/publications/ascb-journals/",
+      "scope_zh": "生命科學教育研究、實證教學與生物學學習。",
+      "indices": [
+        "SCIE",
+        "Scopus"
+      ],
+      "indices_source": "https://www.wos-journal.info/journalid/14460",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=5000158308&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 1.343,
+        "sjr_quartile": "Q1",
+        "sjr_rank": "132/1684",
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=5000158308&tip=sid",
+        "jif": 3.6,
+        "jif_year": 2025,
+        "jif_source_url": "https://www.wos-journal.info/journalid/14460",
+        "jif_source_type": "secondary",
+        "jcr_quartile": "Q1",
+        "jcr_category": "EDUCATION, SCIENTIFIC DISCIPLINES",
+        "jcr_rank": null,
+        "jcr_year": 2025,
+        "jcr_source_url": "https://www.wos-journal.info/journalid/14460",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": null,
+        "jcr_rank_source_type": null,
+        "citescore": 7.6,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://journalrank.rcsi.science/ru/record-sources/indicators/3552/?order=Desc&page=1&pagesize=100&sort=TypeId",
+        "citescore_source_type": "secondary",
+        "scopus_quartile": "Q1",
+        "scopus_category": "Education",
+        "scopus_rank": "140/1698",
+        "scopus_percentile": "91%",
+        "scopus_rank_source_url": "https://journalcompass.com/en/journals/cbe-life-sciences-education-19317913.html",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "discipline",
+        "core"
+      ]
+    },
+    {
+      "id": "jbe",
+      "name": "Journal of Biological Education",
+      "abbr": "JBE",
+      "category": "discipline",
+      "category_zh": "學科科學教育",
+      "publisher": "Taylor & Francis",
+      "issn": "2157-6009",
+      "issns": [
+        "2157-6009",
+        "0021-9266"
+      ],
+      "issn_print": "0021-9266",
+      "issn_electronic": "2157-6009",
+      "website": "https://www.tandfonline.com/journals/rjbe20/about-this-journal",
+      "scope_url": "https://www.tandfonline.com/journals/rjbe20/about-this-journal",
+      "scope_zh": "各教育階段生物教學、學習、評量及實務。",
+      "indices": [
+        "SCIE",
+        "SSCI",
+        "Scopus"
+      ],
+      "indices_source": "https://akaturk.com/journals/29571?lang=en",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=29571&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.595,
+        "sjr_quartile": "Q1",
+        "sjr_rank": "117/476",
+        "sjr_category": "Agricultural and Biological Sciences (miscellaneous)",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=29571&tip=sid",
+        "jif": 1.2,
+        "jif_year": 2025,
+        "jif_source_url": "https://www.tandfonline.com/journals/rjbe20/about-this-journal",
+        "jif_source_type": "publisher",
+        "jcr_quartile": "Q3",
+        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_rank": "430/760",
+        "jcr_year": 2025,
+        "jcr_source_url": "https://akaturk.com/journals/29571?lang=en",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": "https://akaturk.com/journals/29571?lang=en",
+        "jcr_rank_source_type": "secondary",
+        "citescore": 4.1,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://www.tandfonline.com/journals/rjbe20/about-this-journal",
+        "citescore_source_type": "publisher",
+        "scopus_quartile": "Q2",
+        "scopus_category": "Education",
+        "scopus_rank": "432/1698",
+        "scopus_percentile": "74%",
+        "scopus_rank_source_url": "https://journalindexes.com/journal-of-biological-education-00219266/",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": "",
+        "jcr_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "discipline",
+        "core"
+      ]
+    },
+    {
+      "id": "jmbe",
+      "name": "Journal of Microbiology & Biology Education",
+      "abbr": "JMBE",
+      "category": "discipline",
+      "category_zh": "學科科學教育",
+      "publisher": "American Society for Microbiology",
+      "issn": "1935-7885",
+      "issns": [
+        "1935-7885",
+        "1935-7877"
+      ],
+      "issn_print": "1935-7877",
+      "issn_electronic": "1935-7885",
+      "website": "https://journals.asm.org/journal/jmbe",
+      "scope_url": "https://journals.asm.org/journal/jmbe/scope",
+      "scope_zh": "微生物與生物教育研究、教學工具與實作。",
+      "indices": [
+        "ESCI",
+        "Scopus"
+      ],
+      "indices_source": "https://www.wos-journal.info/journalid/5597",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=21100905384&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.443,
+        "sjr_quartile": "Q2",
+        "sjr_rank": "162/476",
+        "sjr_category": "Agricultural and Biological Sciences (miscellaneous)",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=21100905384&tip=sid",
+        "jif": 1.6,
+        "jif_year": 2025,
+        "jif_source_url": "https://www.wos-journal.info/journalid/5597",
+        "jif_source_type": "secondary",
+        "jcr_quartile": "Q3",
+        "jcr_category": "EDUCATION, SCIENTIFIC DISCIPLINES",
+        "jcr_rank": null,
+        "jcr_year": 2025,
+        "jcr_source_url": "https://www.wos-journal.info/journalid/5597",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": null,
+        "jcr_rank_source_type": null,
+        "citescore": 2.8,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://journalindexes.com/journal-of-microbiology-and-biology-education-19357877/",
+        "citescore_source_type": "secondary",
+        "scopus_quartile": "Q2",
+        "scopus_category": null,
+        "scopus_rank": null,
+        "scopus_percentile": null,
+        "scopus_rank_source_url": "https://journalindexes.com/journal-of-microbiology-and-biology-education-19357877/",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": "Public best quartile; exact subject not verified"
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "discipline",
+        "core"
+      ]
+    },
+    {
+      "id": "jge",
+      "name": "Journal of Geoscience Education",
+      "abbr": "JGE",
+      "category": "discipline",
+      "category_zh": "學科科學教育",
+      "publisher": "Taylor & Francis",
+      "issn": "1089-9995",
+      "issns": [
+        "1089-9995"
+      ],
+      "issn_print": "1089-9995",
+      "issn_electronic": null,
+      "website": "https://www.tandfonline.com/journals/ujge20/about-this-journal",
+      "scope_url": "https://www.tandfonline.com/journals/ujge20/about-this-journal",
+      "scope_zh": "地球科學、氣候與環境科學教學、學習及評量。",
+      "indices": [
+        "Scopus"
+      ],
+      "indices_source": "https://www.scimagojr.com/journalsearch.php?q=24418&tip=sid",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=24418&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.477,
+        "sjr_quartile": "Q2",
+        "sjr_rank": "147/385",
+        "sjr_category": "Earth and Planetary Sciences (miscellaneous)",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=24418&tip=sid",
+        "citescore": 3.8,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://www.tandfonline.com/journals/ujge20/about-this-journal",
+        "citescore_source_type": "publisher",
+        "scopus_quartile": "Q2",
+        "scopus_category": null,
+        "scopus_rank": null,
+        "scopus_percentile": null,
+        "scopus_rank_source_url": "https://www.tandfonline.com/journals/ujge20/about-this-journal",
+        "scopus_rank_source_type": "publisher",
+        "jcr_year": null,
+        "jif_year": null,
+        "scopus_category_note": "Public best quartile; exact subject not verified"
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "WoS index not confirmed; this is not proof of non-indexing.",
+      "tags": [
+        "discipline",
+        "environment"
+      ]
+    },
+    {
+      "id": "jster",
+      "name": "Journal for STEM Education Research",
+      "abbr": "JSTER",
+      "category": "stem",
+      "category_zh": "STEM 與數理教育",
+      "publisher": "Springer Nature",
+      "issn": "2520-8713",
+      "issns": [
+        "2520-8713",
+        "2520-8705"
+      ],
+      "issn_print": "2520-8705",
+      "issn_electronic": "2520-8713",
+      "website": "https://link.springer.com/journal/41979",
+      "scope_url": "https://link.springer.com/journal/41979",
+      "scope_zh": "跨學科 STEM 教育、課程、教師專業及認知與情意學習研究。",
+      "indices": [
+        "Scopus"
+      ],
+      "indices_source": "https://www.scimagojr.com/journalsearch.php?q=21101142659&tip=sid",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=21101142659&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 1.483,
+        "sjr_quartile": "Q1",
+        "sjr_rank": "110/1684",
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=21101142659&tip=sid",
+        "citescore": 8.7,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://journalsearches.com/journal.php?title=journal+for+stem+education+research",
+        "citescore_source_type": "secondary",
+        "scopus_quartile": null,
+        "scopus_category": null,
+        "scopus_rank": null,
+        "scopus_percentile": null,
+        "scopus_rank_source_url": null,
+        "scopus_rank_source_type": "secondary",
+        "jcr_year": null,
+        "jif_year": null
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "WoS index not confirmed; this is not proof of non-indexing.",
+      "tags": [
+        "stem"
+      ]
+    },
+    {
+      "id": "ejmste",
+      "name": "EURASIA Journal of Mathematics, Science and Technology Education",
+      "abbr": "EJMSTE",
+      "category": "stem",
+      "category_zh": "STEM 與數理教育",
+      "publisher": "Modestum",
+      "issn": "1305-8223",
+      "issns": [
+        "1305-8223",
+        "1305-8215"
+      ],
+      "issn_print": "1305-8215",
+      "issn_electronic": "1305-8223",
+      "website": "https://www.ejmste.com/",
+      "scope_url": "https://www.ejmste.com/home/aims-and-scope",
+      "scope_zh": "數學、科學、科技與工程教育研究。",
+      "indices": [
+        "Scopus"
+      ],
+      "indices_source": "https://www.scimagojr.com/journalsearch.php?q=4400151729&tip=sid",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=4400151729&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.693,
+        "sjr_quartile": "Q2",
+        "sjr_rank": null,
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=4400151729&tip=sid",
+        "citescore": 5.0,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://journalindexes.com/eurasia-journal-of-mathematics-science-and-technology-education-13058215/",
+        "citescore_source_type": "secondary",
+        "scopus_quartile": "Q1",
+        "scopus_category": "Education",
+        "scopus_rank": "333/1698",
+        "scopus_percentile": "80%",
+        "scopus_rank_source_url": "https://journalindexes.com/eurasia-journal-of-mathematics-science-and-technology-education-13058215/",
+        "scopus_rank_source_type": "secondary",
+        "jcr_year": null,
+        "jif_year": null,
+        "scopus_category_note": "",
+        "sjr_quartile_source_url": "https://whichjournals.com/journal/1305-8223/"
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "官方歷史紀錄：SSCI 2012–2018；現行 WoS 收錄未確認，不沿用舊標示。",
+      "tags": [
+        "stem",
+        "discipline",
+        "core"
+      ]
+    },
+    {
+      "id": "ajee",
+      "name": "Australian Journal of Environmental Education",
+      "abbr": "AJEE",
+      "category": "environment",
+      "category_zh": "環境與永續教育",
+      "publisher": "Cambridge University Press",
+      "issn": "2049-775X",
+      "issns": [
+        "2049-775X",
+        "0814-0626"
+      ],
+      "issn_print": "0814-0626",
+      "issn_electronic": "2049-775X",
+      "website": "https://www.cambridge.org/core/journals/australian-journal-of-environmental-education",
+      "scope_url": "https://www.cambridge.org/core/journals/australian-journal-of-environmental-education",
+      "scope_zh": "當代環境與永續教育研究、教學實務。",
+      "indices": [
+        "ESCI",
+        "Scopus"
+      ],
+      "indices_source": "https://www.cambridge.org/core/journals/australian-journal-of-environmental-education/information/about-this-journal/abstracting-and-indexing",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=19600161815&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.674,
+        "sjr_quartile": "Q2",
+        "sjr_rank": "428/1684",
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=19600161815&tip=sid",
+        "jif": 1.9,
+        "jif_year": 2025,
+        "jif_source_url": "https://www.cambridge.org/core/journals/australian-journal-of-environmental-education/information/about-this-journal/journal-metrics",
+        "jif_source_type": "publisher",
+        "jcr_quartile": "Q2",
+        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_rank": "268/763",
+        "jcr_year": 2025,
+        "jcr_source_url": "https://www.letpub.com/journal-selector/journal/16407",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": "https://www.letpub.com/journal-selector/journal/16407",
+        "jcr_rank_source_type": "secondary",
+        "citescore": 4.0,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://www.cambridge.org/core/journals/australian-journal-of-environmental-education/information/about-this-journal/journal-metrics",
+        "citescore_source_type": "publisher",
+        "scopus_quartile": "Q2",
+        "scopus_category": "Education",
+        "scopus_rank": "453/1698",
+        "scopus_percentile": "73%",
+        "scopus_rank_source_url": "https://journalcompass.com/journals/australian-journal-of-environmental-education-08140626.html",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": "",
+        "jcr_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "irgee",
+      "name": "International Research in Geographical and Environmental Education",
+      "abbr": "IRGEE",
+      "category": "environment",
+      "category_zh": "環境與永續教育",
+      "publisher": "Taylor & Francis",
+      "issn": "1747-7611",
+      "issns": [
+        "1747-7611",
+        "1038-2046"
+      ],
+      "issn_print": "1038-2046",
+      "issn_electronic": "1747-7611",
+      "website": "https://www.tandfonline.com/journals/rgee20/about-this-journal",
+      "scope_url": "https://www.tandfonline.com/journals/rgee20/about-this-journal",
+      "scope_zh": "地理與環境教育的教學與學習研究。",
+      "indices": [
+        "ESCI",
+        "Scopus"
+      ],
+      "indices_source": "https://www.wos-journal.info/journalid/3508",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=29238&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.653,
+        "sjr_quartile": "Q2",
+        "sjr_rank": "225/870",
+        "sjr_category": "Geography, Planning and Development",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=29238&tip=sid",
+        "jif": 2.3,
+        "jif_year": 2025,
+        "jif_source_url": "https://www.tandfonline.com/journals/rgee20/about-this-journal",
+        "jif_source_type": "publisher",
+        "jcr_quartile": "Q2",
+        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_rank": "200/760",
+        "jcr_year": 2025,
+        "jcr_source_url": "https://journalcompass.com/en/journals/international-research-in-geographical-and-environmental-education-10382046.html",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": "https://journalcompass.com/en/journals/international-research-in-geographical-and-environmental-education-10382046.html",
+        "jcr_rank_source_type": "secondary",
+        "citescore": 5.4,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://www.tandfonline.com/journals/rgee20/about-this-journal",
+        "citescore_source_type": "publisher",
+        "scopus_quartile": "Q1",
+        "scopus_category": "Education",
+        "scopus_rank": "292/1698",
+        "scopus_percentile": "82%",
+        "scopus_rank_source_url": "https://journalcompass.com/en/journals/international-research-in-geographical-and-environmental-education-10382046.html",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": "",
+        "jcr_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "visitor-studies",
+      "name": "Visitor Studies",
+      "abbr": "Visitor Studies",
+      "category": "informal",
+      "category_zh": "非正式科學教育",
+      "publisher": "Taylor & Francis",
+      "issn": "1934-7715",
+      "issns": [
+        "1934-7715",
+        "1064-5578"
+      ],
+      "issn_print": "1064-5578",
+      "issn_electronic": "1934-7715",
+      "website": "https://www.tandfonline.com/journals/uvst20/about-this-journal",
+      "scope_url": "https://www.tandfonline.com/journals/uvst20/about-this-journal",
+      "scope_zh": "博物館、自然教育中心等校外學習場域的參觀者研究。",
+      "indices": [
+        "ESCI",
+        "Scopus"
+      ],
+      "indices_source": "https://www.wos-journal.info/journalid/25492",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=18300156707&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.793,
+        "sjr_quartile": "Q1",
+        "sjr_rank": "2/101",
+        "sjr_category": "Museology",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=18300156707&tip=sid",
+        "jif": 1.5,
+        "jif_year": 2025,
+        "jif_source_url": "https://www.tandfonline.com/journals/uvst20/about-this-journal",
+        "jif_source_type": "publisher",
+        "jcr_quartile": "Q3",
+        "jcr_category": "HOSPITALITY, LEISURE, SPORT & TOURISM",
+        "jcr_rank": null,
+        "jcr_year": 2025,
+        "jcr_source_url": "https://journalcompass.com/en/journals/visitor-studies-10645578.html",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": null,
+        "jcr_rank_source_type": null,
+        "citescore": 3.4,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://www.tandfonline.com/journals/uvst20/about-this-journal",
+        "citescore_source_type": "publisher",
+        "scopus_quartile": "Q1",
+        "scopus_category": "Museology",
+        "scopus_rank": "5/96",
+        "scopus_percentile": "95%",
+        "scopus_rank_source_url": "https://journalcompass.com/en/journals/visitor-studies-10645578.html",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "informal"
+      ]
+    },
+    {
+      "id": "jme",
+      "name": "Journal of Museum Education",
+      "abbr": "JME",
+      "category": "informal",
+      "category_zh": "非正式科學教育",
+      "publisher": "Taylor & Francis",
+      "issn": "2051-6169",
+      "issns": [
+        "2051-6169",
+        "1059-8650"
+      ],
+      "issn_print": "1059-8650",
+      "issn_electronic": "2051-6169",
+      "website": "https://www.tandfonline.com/journals/rjme20/about-this-journal",
+      "scope_url": "https://www.tandfonline.com/journals/rjme20/about-this-journal",
+      "scope_zh": "藝術、科學及歷史博物館教育、實務與學習評估。",
+      "indices": [
+        "ESCI",
+        "Scopus"
+      ],
+      "indices_source": "https://www.wos-journal.info/journalid/9046",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=21100386854&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 0.412,
+        "sjr_quartile": "Q1",
+        "sjr_rank": "9/101",
+        "sjr_category": "Museology",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=21100386854&tip=sid",
+        "jif": 0.7,
+        "jif_year": 2025,
+        "jif_source_url": "https://www.tandfonline.com/journals/rjme20/about-this-journal",
+        "jif_source_type": "publisher",
+        "jcr_quartile": "Q3",
+        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_rank": null,
+        "jcr_year": 2025,
+        "jcr_source_url": "https://journalcompass.com/en/journals/journal-of-museum-education-10598650.html",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": null,
+        "jcr_rank_source_type": null,
+        "citescore": 1.6,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://www.tandfonline.com/journals/rjme20/about-this-journal",
+        "citescore_source_type": "publisher",
+        "scopus_quartile": "Q1",
+        "scopus_category": "Museology",
+        "scopus_rank": "14/96",
+        "scopus_percentile": "85%",
+        "scopus_rank_source_url": "https://journalcompass.com/en/journals/journal-of-museum-education-10598650.html",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "informal"
+      ]
+    },
+    {
+      "id": "jcal",
+      "name": "Journal of Computer Assisted Learning",
+      "abbr": "JCAL",
+      "category": "technology",
+      "category_zh": "數位學習與教育科技",
+      "publisher": "Wiley",
+      "issn": "1365-2729",
+      "issns": [
+        "1365-2729",
+        "0266-4909"
+      ],
+      "issn_print": "0266-4909",
+      "issn_electronic": "1365-2729",
+      "website": "https://onlinelibrary.wiley.com/journal/13652729",
+      "scope_url": "https://onlinelibrary.wiley.com/journal/13652729",
+      "scope_zh": "數位學習、電腦輔助教學與學習設計，包含科學學習及 STEM 研究。",
+      "indices": [
+        "SSCI",
+        "Scopus"
+      ],
+      "indices_source": "https://journalcompass.com/en/journals/journal-of-computer-assisted-learning-02664909.html",
+      "scopus_index_source": "https://www.scimagojr.com/journalsearch.php?q=26183&tip=sid",
+      "metrics": {
+        "checked_on": "2026-12-25",
+        "sjr_year": 2025,
+        "sjr": 2.155,
+        "sjr_quartile": "Q1",
+        "sjr_rank": "43/1684",
+        "sjr_category": "Education",
+        "sjr_source_url": "https://www.scimagojr.com/journalsearch.php?q=26183&tip=sid",
+        "jif": 5.7,
+        "jif_year": 2025,
+        "jif_source_url": "https://onlinelibrary.wiley.com/journal/13652729",
+        "jif_source_type": "publisher",
+        "jcr_quartile": "Q1",
+        "jcr_category": "EDUCATION & EDUCATIONAL RESEARCH",
+        "jcr_rank": "35/760",
+        "jcr_year": 2025,
+        "jcr_source_url": "https://journalcompass.com/en/journals/journal-of-computer-assisted-learning-02664909.html",
+        "jcr_source_type": "secondary",
+        "jcr_rank_source_url": "https://journalcompass.com/en/journals/journal-of-computer-assisted-learning-02664909.html",
+        "jcr_rank_source_type": "secondary",
+        "citescore": 11.9,
+        "citescore_year": 2025,
+        "citescore_source_url": "https://onlinelibrary.wiley.com/journal/13652729",
+        "citescore_source_type": "publisher",
+        "scopus_quartile": "Q1",
+        "scopus_category": "Education",
+        "scopus_rank": "49/1698",
+        "scopus_percentile": null,
+        "scopus_rank_source_url": "https://journalcompass.com/en/journals/journal-of-computer-assisted-learning-02664909.html",
+        "scopus_rank_source_type": "secondary",
+        "scopus_category_note": "",
+        "jcr_category_note": ""
+      },
+      "metrics_status": "Public sources; secondary metrics require official confirmation. Missing values not imputed.",
+      "review_date": "2026-12-25",
+      "index_note": "",
+      "tags": [
+        "technology"
+      ]
     }
   ]
 }
