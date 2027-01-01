@@ -1,0 +1,25 @@
+/* v0.7.2 release history; inherits existing SEJE type and theme. */
+.release-trigger{display:inline-flex;align-items:center;gap:7px;padding:8px 0;color:var(--accent);font:600 12px/1.4 Arial,"Noto Sans TC",sans-serif;background:none;border:0;cursor:pointer;text-align:left;text-underline-offset:4px}
+.release-trigger:hover{text-decoration:underline}
+.release-trigger:focus-visible,.release-close:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.release-trigger svg{flex-shrink:0}
+.hero-actions{flex-wrap:wrap}
+.release-history-dialog{box-sizing:border-box;width:min(720px,calc(100vw - 32px));max-height:min(82vh,760px);padding:0;margin:auto;border:1px solid var(--line);border-radius:10px;color:var(--ink);background:var(--panel);box-shadow:0 24px 80px #12182738;overflow:hidden}
+.release-history-dialog[open]{display:flex;flex-direction:column}
+.release-history-dialog::backdrop{background:rgba(20,25,38,.48)}
+.release-header{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding:24px 30px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+.release-header h2{font:500 clamp(25px,4vw,34px)/1.18 Georgia,"Noto Serif TC",serif;margin:0 0 7px;letter-spacing:-.35px}
+.release-header p{color:var(--muted);margin:0;font-size:13px;line-height:1.5}
+.release-close{border:1px solid var(--line);background:var(--wash);color:var(--ink);border-radius:6px;width:36px;height:36px;flex:0 0 36px;cursor:pointer;font-size:24px;line-height:1}
+.release-scroll{min-height:0;overflow:auto;overscroll-behavior:contain;padding:0 30px 24px}
+.release-entry{padding:22px 0;border-bottom:1px solid var(--line)}
+.release-meta{display:flex;gap:11px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.release-version{font-weight:700;color:var(--accent);font-size:13px;letter-spacing:.2px}
+.release-date{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+.release-title{font-weight:650;font-size:17px;line-height:1.4;margin:0 0 8px;color:var(--ink)}
+.release-changes{margin:0;padding-left:20px;font-size:13.5px;line-height:1.72;color:var(--ink)}
+.release-changes li+li{margin-top:7px}
+.release-changes li::marker{color:var(--accent)}
+.release-note{font-size:12px;line-height:1.65;color:var(--muted);margin:18px 0 0}
+body.dark .release-trigger,body.dark .release-version{color:#d2b9e6}
+@media(max-width:600px){.release-history-dialog{width:calc(100vw - 22px);max-height:86dvh}.release-header{padding:19px 18px 15px}.release-scroll{padding:0 18px 20px}.release-entry{padding:18px 0}.release-changes{font-size:14px}.release-trigger{font-size:12px}}
